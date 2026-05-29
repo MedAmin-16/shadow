@@ -1,0 +1,32 @@
+Let's implement a complete, enterprise-grade DevOps, Resilience, and Dockerization Engine for the entire ShadowTwin platform. We need a fully containerized, self-healing, and high-availability architecture.
+
+Please build and implement the following components across our directory:
+
+1. Multi-Stage Docker Configuration (Root Directory)
+- Create a production-ready `Dockerfile`:
+  - Stage 1 (Build): Set up the Node.js environment, install all dependencies, compile TypeScript for the backend, and generate the optimized production assets for the frontend.
+  - Stage 2 (Production Run): Use a stable Linux base image (e.g., node-slim or debian) equipped with the necessary system libraries for headless browser automation.
+  - Binary Provisioning: Automatically fetch and configure our core security CLI tools into `/usr/local/bin/` so they are fully executable: `subfinder`, `nuclei`, `sqlmap`, `dalfox`, `katana`, `assetfinder`, `httprobe`.
+  - Playwright Instance: Execute `npx playwright install --with-deps chromium` inside the container layer so our ShadowLogic AI engine has a stable, natively isolated Chromium runtime.
+
+2. Production Docker Compose (`docker-compose.yml`)
+- Define the main orchestration service (`shadowtwin-app`).
+- Map standard networking ports, inject all live environment variables (`GROQ_API_KEY`, DB creds, etc.), and set `restart: unless-stopped`.
+- Configure Persistent Storage Volumes:
+  - Map our internal database files and the `secret_vault/` directory to the host machine to guarantee 100% data persistence across container rebuilds.
+  - Map a local `logs/` directory to aggregate all server outputs.
+
+3. Background Watchdog & Structured Logs (`server/src/devops/`)
+- Setup an internal process manager fallback (or native cluster wrapper) that triggers automatic runtime restarts with exponential backoff if a heavy scanning routine freezes or crashes the process.
+- Integrate a structured logging setup (using `winston` or `pino`) that dumps to `logs/combined.log` and `logs/error.log` with a strict Log Rotation policy (max 10MB per file, max 3 rotated files retained) to shield the container disk from exhaustion.
+- Build a lightweight cron-style background task that takes an automated operational DB backup once every 24 hours and secures it in `secret_vault/backups/`.
+
+4. Real-Time Health Check API & Diagnostic UI Panel
+- Expose an active internal health check route: `/api/devops/health`. This service must run automated shell verifications to check if each CLI binary is live in the path, verify database query pool responsiveness, and check active system resource loads.
+- Connect this backend status payload to a clean, executive administrative health bar in our UI sidebar (restricted to admins), displaying real-time green/red status pills (`SYSTEMS ONLINE`, `NUCLEI: ACTIVE`, `PLAYWRIGHT: READY`).
+
+5. Local Deployment Orchestrator (`deploy.sh`)
+- Create a streamlined bash automation script to wrap the cycle locally: `docker-compose down && docker-compose build --no-cache && docker-compose up -d`.
+- Include a final validation phase that automatically pings our `/api/devops/health` endpoint from within the active container to verify everything is operational.
+
+Ensure the entire container layer and monitoring module are highly optimized, clean, secure, and fully aligned with our global aesthetic.

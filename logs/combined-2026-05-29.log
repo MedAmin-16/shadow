@@ -1,0 +1,6 @@
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-29 02:14:12.827"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-29 02:14:12.828"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-29 18:48:02.375"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-29 18:48:02.376"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-29 23:42:21.279"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-29 23:42:21.281"}

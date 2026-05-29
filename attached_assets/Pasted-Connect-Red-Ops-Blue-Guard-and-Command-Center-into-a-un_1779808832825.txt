@@ -1,0 +1,72 @@
+Connect Red Ops, Blue Guard, and Command Center into a unified demonstration workflow.
+
+DEMO MODE = ENABLED
+
+Requirements:
+
+1. Generate realistic synthetic cybersecurity data across the entire platform.
+   - Never use random nonsense values.
+   - Generate believable enterprise security events.
+   - All data must be internally consistent.
+
+2. Red Ops:
+   - Create realistic scan sessions.
+   - Generate vulnerabilities with severity levels.
+   - Produce attack chains.
+   - Create ShadowLogic findings.
+   - Generate attack graph nodes and relationships.
+   - Populate Loot Vault with example credentials, secrets, tokens, and config exposures.
+   - Produce realistic agent logs and AI reasoning.
+
+3. Blue Guard:
+   - Automatically create security alerts from Red Ops findings.
+   - Generate SOC incidents.
+   - Generate investigation timelines.
+   - Create remediation tickets.
+   - Create threat hunting events.
+   - Generate defensive recommendations.
+
+4. Command Center:
+   - Aggregate all Red Ops and Blue Guard data.
+   - Calculate security score.
+   - Calculate risk exposure.
+   - Display active operations.
+   - Display executive summaries.
+   - Display strategic activity feed.
+
+5. Correlation Rules:
+   Example:
+   - Red Ops discovers SQL Injection.
+   - Blue Guard receives incident ticket.
+   - Command Center updates risk score.
+   - Executive report reflects the new risk.
+
+   Example:
+   - Red Ops discovers exposed credentials.
+   - Blue Guard creates credential compromise alert.
+   - Command Center displays elevated threat posture.
+
+6. Demo Dataset:
+   Create:
+   - 25 completed scans
+   - 12 active scans
+   - 70 vulnerabilities
+   - 15 attack chains
+   - 40 security alerts
+   - 25 remediation tickets
+   - 10 active investigations
+   - 8 executive reports
+
+7. Dashboard Metrics:
+   - Must appear realistic.
+   - Must remain stable.
+   - No Math.random() updates.
+   - No fake ticking counters.
+   - Data only changes when simulated events occur.
+
+8. Add a global DEMO MODE badge visible in all workspaces.
+
+9. Build a complete demonstration story:
+   Discovery → Exploitation → Detection → Investigation → Remediation → Executive Reporting
+
+10. Keep all generated data isolated behind a DEMO_MODE flag so it can be disabled later for production.

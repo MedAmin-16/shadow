@@ -1,0 +1,102 @@
+You are working on an existing production web application.
+
+Current architecture:
+After login, the user sees TWO main modules (two big entry doors):
+1. Red Ops (offensive security workspace)
+2. Blue Guard (defensive security workspace)
+
+ISSUE:
+Some Blue Team / defensive features were incorrectly implemented inside Red Ops.
+
+TASK:
+You must REFACTOR the system by MOVING all Blue Team features from Red Ops into Blue Guard.
+
+IMPORTANT RULES:
+- Do NOT break login system.
+- Do NOT change authentication flow.
+- Do NOT delete features, only relocate them.
+- Do NOT redesign UI unless required for consistency.
+- Keep all existing data and Socket.IO connections working.
+
+====================================
+WHAT TO MOVE FROM RED OPS → BLUE GUARD
+====================================
+
+Move ALL defensive / detection / monitoring logic including:
+
+1. Incident & Detection Logic
+- Any ALERT, DETECT, BLOCK, CONTAINMENT events
+- Real-time threat detection logic
+- Incident classification system
+
+2. Cyber Range Blue AI Logic
+- Blue AI decision engine (defensive responses only)
+- WAF blocking simulation
+- IP blocking / mitigation logic
+- Honeypot / containment strategies
+- Detection scoring system
+
+3. Threat Intelligence (Defensive side)
+- CVE / KEV risk interpretation for mitigation
+- Vulnerability risk scoring for defense
+- Exposure analysis used for protection decisions
+
+4. Security Telemetry (Defensive KPIs)
+- Security score calculation logic
+- Risk exposure dashboards (defensive view)
+- Blue team metrics and analytics
+
+====================================
+KEEP INSIDE RED OPS ONLY
+====================================
+
+- Attack Graph system
+- Recon / scanning agents
+- Exploit execution engine
+- Vulnerability discovery
+- Agent Memory (attacker memory)
+- Loot Vault (post-exploitation data)
+- OPSEC / stealth attack modes
+- Red AI logic (offensive behavior)
+
+====================================
+BLUE GUARD MODULE REQUIREMENTS
+====================================
+
+Create /blue-guard as a full SOC-like defensive system:
+
+UI:
+- Blue / cyan cyber defense theme
+- SOC dashboard style
+- Live incident feed
+- Alerts center (severity-based)
+- Defensive timeline (attack → detection → response)
+
+Features:
+- Real-time threat detection dashboard
+- Incident response tracking
+- Attack blocking visualization
+- Blue AI defensive engine
+- Correlation of multiple events into incidents
+
+====================================
+INTEGRATION RULES
+====================================
+
+- Use shared WorkspaceSync only for data consistency
+- Red Ops and Blue Guard communicate via events (Socket.IO)
+- Cyber Range feeds results into BOTH systems:
+  - Red shows attack execution
+  - Blue shows detection + response
+- Command Center can display aggregated metrics but must NOT duplicate logic
+
+====================================
+GOAL
+====================================
+
+Achieve clean separation:
+- Red Ops = OFFENSE only
+- Blue Guard = DEFENSE only
+- Shared layer = Intelligence + sync
+
+Refactor the codebase professionally without breaking any existing functionality.

@@ -1,0 +1,27 @@
+Let's systematically resolve all 6 Core P0 Vulnerabilities identified in the Security Audit to upgrade the platform's execution score. Apply these structural updates across the codebase immediately, keeping everything production-grade and clean:
+
+1. RESOLVE P0.1: Remove Artificial Scanners Delays
+- Audit `server/src/shadowlogic/` and related agent scanning/recon services. Remove all artificial `sleep()` or simulated `setTimeout()` delays embedded inside the automated loop execution code. Scanners must process and stream raw findings immediately at maximum CPU/network efficiency to maintain technical trust.
+
+2. RESOLVE P0.2: Implement "AI-Assisted" Label for Deducted Vulns
+- In `vulnAgent.ts` and the main reporting pipelines, audit where the LLM "deduces" or infers vulnerability status when direct scanner tools (like Nuclei) return no findings.
+- Explicitly separate these outputs: Tag any tool-verified finding as `confirmed_by: "tool"` and any LLM-inferred finding as `confirmed_by: "ai_hypothesis"`. In the UI layouts, clearly label them with an "AI-Assisted / Conceptual" badge to protect platform liability.
+
+3. RESOLVE P0.3: Persist API Keys to the Database
+- Refactor `apiKeyAuth.ts` to stop using a volatile, ephemeral in-memory JavaScript `Map()`.
+- Rewrite the lookup and validation logic to securely query our persistent `apiKeysTable` inside PostgreSQL/Drizzle, ensuring keys are retained across server restarts and container lifecycle crashes.
+
+4. RESOLVE P0.4: Migrate Sessions from Memory Store to Database
+- In the main Express server configuration, replace the default, memory-leaking `MemoryStore` used by `express-session`.
+- Install and configure `connect-pg-simple` to store all active session tables natively inside our PostgreSQL database pool. This ensures user logins persist perfectly when containers rebuild.
+
+5. RESOLVE P0.5: Gated Demo Mode Toggle (DO NOT DELETE THE DEMO ENGINE)
+- We absolute need the demo capabilities for investor pitches and startup label evaluation. Do NOT remove `demo_sync_engine.ts`.
+- Instead, wrap the cron initialization in a strict conditional checking for an environment variable: `if (process.env.ALLOW_DEMO_SEEDING === "true")`.
+- Introduce an administrative endpoint `POST /api/devops/demo-toggle` (restricted to admin sessions only) to let us manually turn on/off the simulation stream or clear fake rows from the UI sidebar health panel. When active, display a elegant pulsing `● DEMO MODE ACTIVE` status in the frontend header view.
+
+6. RESOLVE P0.6: Enforce Strict Production ENCRYPTION_KEY Check
+- In `server/src/utils/encryption.ts`, modify the initialization setup. 
+- If `process.env.NODE_ENV === "production"`, completely disable the insecure local string fallback. The application must explicitly throw a hard error and crash/refuse to boot if `process.env.ENCRYPTION_KEY` is missing or is not exactly 32 characters long.
+
+Verify all refactored routes and files remain completely backward-compatible with our multi-stage Docker environment.

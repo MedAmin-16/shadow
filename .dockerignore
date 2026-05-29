@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Replit-specific
+.local/
+.replit
+replit.nix
+.upm/
+.cache/
+
+# Version control
+.git/
+.gitignore
+
+# Logs and state
+*.log
+live_stream.log
+session_state.json
+auth_vault.json
+exfiltration_audit.json
+
+# Scan outputs and tooling
+sqlmap/
+nuclei-templates/
+pro_results/
+secret_vault/
+reports/
+bin/
+custom_payloads.txt
+
+# Dev assets not needed in production
+attached_assets/
+
+# Documentation
+*.md
+shadow-twin-technical-report.md
+
+# Playwright browser cache (installed fresh in Docker)
+.cache/ms-playwright/
+
+# Migrations (handled via db:push in entrypoint)
+migrations/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

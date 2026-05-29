@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "xSg2iUcOE8N883XxSl5Ja"
+uri = "file://shadow-twin-technical-report.md"
+type = "text"
+title = "Shadow Twin — Comprehensive Technical Report"
+
+[[outputs]]
+id = "57d9faGKiMwajhPH01eWr"
+uri = "file://SHADOWTWIN_AUDIT_REPORT.md"
+type = "text"
+title = "ShadowTwin — Full Technical & Business Audit Report"

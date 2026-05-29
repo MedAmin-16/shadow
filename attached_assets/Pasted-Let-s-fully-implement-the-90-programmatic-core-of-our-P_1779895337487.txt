@@ -1,0 +1,29 @@
+Let's fully implement the 90% programmatic core of our P1 Beta Launch Roadmap. We need to upgrade ShadowTwin from a solo developer prototype into a secure, multi-tenant, production-ready B2B SaaS platform with a complete Hybrid Payment Engine (Credit Card + Crypto).
+
+Please execute the following implementations across our repository:
+
+1. COMPREHENSIVE SCHEMA EXPANSION (`shared/schema.ts` & DB Push)
+Update and expand our database models to support enterprise multi-tenancy and monetization:
+- `organizations`: Add tables for corporate billing profiles, custom tenant routing, and subscription bounds.
+- `organization_members`: Define an RBAC framework using strict enum roles: `owner`, `admin`, `member`, `viewer`.
+- `invitations`: Track organization token invites with expiration timestamps.
+- `subscriptions`: Map live payment profiles. Columns: `id`, `organization_id`, `status` ('active', 'trialing', 'canceled', 'expired'), `tier` ('pro', 'ultimate'), `payment_method` ('stripe', 'crypto'), `stripe_customer_id` (nullable), `crypto_wallet_address` (nullable), `crypto_tx_hash` (nullable), `expires_at` (timestamp).
+
+2. CORE SAAS MIDDLEWARES & AUTH UPGRADES (`server/src/middlewares/`)
+- `rbacHandler.ts`: Create a middleware to enforce role-based route constraints (e.g., only `owner`/`admin` can manage API keys or initiate global organization billing).
+- `planEnforcer.ts`: Refactor the global `hasFeatureAccess()` method. It must actively query the `subscriptions` table. If the tenant's status is not active/trialing, or if their scanned quota is exhausted, block offensive background worker spawning and return a unified 402 Payment Required payload.
+
+3. HYBRID PAYMENT CONTROLLER & WEBHOOKS (`server/src/controllers/billingController.ts`)
+- Establish a dual-track billing controller exposed at `/api/billing/`:
+  - Track A (Credit Card via Stripe/LemonSqueezy): Implement checkout session initialization and a resilient raw-body `/webhook/stripe` receiver that processes `invoice.payment_succeeded` and `customer.subscription.deleted` to instantly mutate subscription statuses in the DB.
+  - Track B (Crypto via Coinbase Commerce / BTCPay Webhook Pattern): Implement a route `POST /api/billing/crypto/checkout` that generates a dynamic wallet session for Bitcoin/Crypto processing. Create a `/webhook/crypto` listener that intercepts incoming network block confirmations, extracts the user metadata, and activates the plan tier upon 100% blockchain confirmation.
+
+4. USER SECURITY FLUIDITY (`server/src/controllers/authController.ts`)
+- Implement the core state logic for secure Password Reset Tokens (stored with hashes and short lifetimes in the DB) and account email verification flags.
+- Dual-Factor (MFA): Integrate native TOTP logic (using a stable helper like `speakeasy` or `otplib`) so admins can activate an encrypted seed, save it to the user profile, and enforce 2FA verification at login.
+
+5. PREMIUM HYBRID CHECKOUT & ORGANIZATIONS MANAGEMENT UI
+- Build a beautiful enterprise pricing and checkouts configuration panel within the layout. When upgrading, provide two clearly isolated paths: "Secure Checkout via Credit Card" and "Anonymous Billing via Bitcoin/Crypto (BTC/USDT)".
+- Include an organization management tab where users can view active seats, invite team members via email, change RBAC dropdown permissions, and monitor remaining subscription scan token limits with dynamic UI visual indicators.
+
+Ensure all new database extensions, route handlers, and middleware loops compile cleanly without affecting our existing DevOps health diagnostics panel or core AI routing layers.

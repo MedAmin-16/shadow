@@ -1,0 +1,14 @@
+[
+  {
+    "protocol": "DNS",
+    "target": "exfil.shadowtwin.internal",
+    "size": 36,
+    "timestamp": "2026-02-26T23:43:33.549Z"
+  },
+  {
+    "protocol": "ICMP",
+    "target": "10.0.0.5",
+    "size": 40,
+    "timestamp": "2026-02-26T23:43:36.160Z"
+  }
+]

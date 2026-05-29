@@ -1,0 +1,21 @@
+Let's fully upgrade the `ShadowLogic AI` engine (`/red-ops/shadowlogic`) to its maximum capability, combining full-spectrum logic detection, smart anti-hallucination guardrails, and a highly cinematic dual-screen UI. 
+
+Please perform the following comprehensive architectural update:
+
+1. CORE ENUM & SWARM CONFIGURATION (The 22 Logic Matrices)
+- In `shadowlogic/agent.ts`, define a strict configuration or array containing all 22 core business logic vulnerability classes we support (e.g., PRICE_MANIPULATION, COUPON_ABUSE, NEGATIVE_QUANTITY, OTP_BYPASS, ACCOUNT_LOCKOUT, SESSION_FIXATION, PRIVILEGE_ESCALATION, WORKFLOW_CIRCV_STEP, REWARD_CONCURRENCY, SMS_GATEWAY_FLOOD, etc.).
+
+2. PHASE 0: CONTEXT-AWARE PROFILING & FILTERING (Anti-False Positives)
+- Before triggering any attacks, use Playwright to execute a quick passive DOM profiling pass of the target site.
+- If NO checkout hooks, price classes, or cart structures are detected -> Instantly bypass/disable: `PRICE_MANIPULATION`, `COUPON_ABUSE`, and `NEGATIVE_QUANTITY`.
+- If NO authentication, inputs, or registration forms are present -> Instantly bypass/disable: `OTP_BYPASS`, `ACCOUNT_LOCKOUT`, and `SESSION_FIXATION`.
+- Update the Groq/OpenRouter LLM context constraint: "You are strictly forbidden from fabricating or reporting a vulnerability type if the live DOM state entirely lacks the operational components associated with that flaw."
+- Print to the log when a cluster is optimized: `[GUARDRAIL] Non-transactional target profile detected. Safely filtering out payment vectors.`
+
+3. CINEMATIC SPLIT-SCREEN UI REDESIGN
+Redesign the frontend view of `/red-ops/shadowlogic` into a balanced 50/50 Dual Command Center:
+- LEFT PANEL ("The AI Brain Terminal"): An absolute black (`bg-[#050505]`) CLI terminal view featuring a blinking green/cyan cursor, subtle CRT scanline effect, dynamic auto-scrolling, and a top pulse header: `● SHADOWLOGIC SWARM ENGINES: ACTIVE`. It must stream the real-time `[THOUGHT]`, `[ACTION]`, and `[OBSERVATION]` agent logs.
+- RIGHT PANEL ("The Ghost Browser View"): A clean mockup of a browser window (with window pill controls and an active target address bar). Inside this layout, render a visual real-time simulation or dynamic steps matching what Playwright is interacting with (e.g., highlighting target elements, text indicators flashing "Intercepting Request...", "Injecting Token...", or "Simulating Context B").
+- STATUS TRACKING PILL: Place a premium tracker at the top that cycles through our matrix, showing exactly which of the 22 vectors is currently active (e.g., `[EVALUATING VECTOR 07/22: CONCURRENT_RACE]`).
+
+Keep the code clean, responsive, fully production-ready, and beautifully connected to our central findings database.

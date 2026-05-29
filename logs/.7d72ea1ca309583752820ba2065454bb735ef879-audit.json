@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": false,
+        "amount": 3
+    },
+    "auditLog": "/home/runner/workspace/logs/.7d72ea1ca309583752820ba2065454bb735ef879-audit.json",
+    "files": [
+        {
+            "date": 1779847345385,
+            "name": "/home/runner/workspace/logs/combined-2026-05-27.log",
+            "hash": "f976173e5e6ce5744d409fee214262a212f0cb67fed26a692d6c539766261d1c"
+        },
+        {
+            "date": 1779929836542,
+            "name": "/home/runner/workspace/logs/combined-2026-05-28.log",
+            "hash": "9746d870c30f1347baacb854f245654fff7b1e12ff4b6399fad68f4961e1252f"
+        },
+        {
+            "date": 1780020849194,
+            "name": "/home/runner/workspace/logs/combined-2026-05-29.log",
+            "hash": "24242a87b492f01199afa72be576bd9e42a6bdff44abc3725c55d425cc2803d9"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,228 @@
+You are working on the existing ShadowTwin production platform.
+
+Current architecture is now correctly separated into:
+- Red Ops (Offense)
+- Blue Guard (Defense)
+- Command Center (Global Intelligence)
+
+The backend systems are strong, but the USER EXPERIENCE and NAVIGATION now need professional restructuring.
+
+Your task is NOT to add more features.
+Your task is to ORGANIZE, SIMPLIFY, and STRUCTURE the existing experience.
+
+IMPORTANT:
+- Do NOT remove any existing functionality.
+- Do NOT break routes.
+- Do NOT break Socket.IO streams.
+- Do NOT remove advanced systems.
+- Focus entirely on UX hierarchy, navigation clarity, onboarding flow, and progressive disclosure.
+
+====================================================
+PHASE 1 — POST-LOGIN HOME HUB
+====================================================
+
+After login, users should land on a NEW clean homepage/dashboard instead of being overwhelmed by many modules.
+
+Create a cinematic but SIMPLE landing hub with ONLY 3 main entry cards:
+
+1. 🔴 Red Ops
+Subtitle:
+"Simulate attacks and uncover vulnerabilities using autonomous offensive AI."
+
+CTA:
+[ Enter Red Ops ]
+
+2. 🔵 Blue Guard
+Subtitle:
+"Detect, analyze, and respond to threats using AI-powered defense systems."
+
+CTA:
+[ Enter Blue Guard ]
+
+3. 🧠 Command Center
+Subtitle:
+"View global security posture, risk exposure, and operational intelligence."
+
+CTA:
+[ Open Command Center ]
+
+Design Requirements:
+- Minimal and premium
+- Futuristic but clean
+- Large cards with subtle hover animations
+- Reduce cognitive overload
+- Clear hierarchy
+- Mobile responsive
+- Keep cinematic ShadowTwin aesthetic
+
+====================================================
+PHASE 2 — SIMPLIFY SIDEBARS
+====================================================
+
+Current sidebars contain too many advanced modules at equal priority.
+
+Refactor navigation into categories.
+
+====================================================
+RED OPS SIDEBAR
+====================================================
+
+Group modules into sections:
+
+ATTACK OPERATIONS
+- Stealth Discovery
+- Attack Graph
+- Red Cyber Range
+
+INTELLIGENCE
+- Agent Memory
+- Loot Vault
+- Threat Intel
+
+REPORTING
+- Intel Reports
+- Audit Trail
+
+ADVANCED
+- Source Code Audit
+- OPSEC Profiles
+
+Requirements:
+- Collapsible sidebar groups
+- Active section highlighting
+- Tooltips for beginners
+- Hide advanced tools by default on smaller screens
+
+====================================================
+BLUE GUARD SIDEBAR
+====================================================
+
+Group modules into sections:
+
+SECURITY OPERATIONS
+- SOC Center
+- Incident Timeline
+- Alerts Center
+
+THREAT DEFENSE
+- Threat Shield
+- Patch Priorities
+- Asset Risk Map
+
+SIMULATION
+- Blue Cyber Range
+- Blue AI Engine
+
+ANALYTICS
+- Risk Metrics
+- Compliance
+
+Requirements:
+- Same UX style as Red Ops
+- Blue/cyan visual identity
+- Clean hierarchy
+
+====================================================
+PHASE 3 — PROGRESSIVE DISCLOSURE
+====================================================
+
+Do NOT show advanced cyber intelligence systems immediately.
+
+Examples:
+- Attack Graph
+- Agent Memory
+- Threat Intel
+- Cyber Range
+- Telemetry Panels
+
+These should appear INSIDE workflows or as expandable tabs.
+
+Goal:
+Beginner users should NOT feel overwhelmed.
+
+====================================================
+PHASE 4 — QUICK ACTIONS
+====================================================
+
+Each main workspace should begin with simple action cards.
+
+====================================================
+RED OPS QUICK ACTIONS
+====================================================
+
+- Start Attack Simulation
+- Run Vulnerability Scan
+- Analyze Attack Path
+- View Findings
+
+====================================================
+BLUE GUARD QUICK ACTIONS
+====================================================
+
+- Monitor Threats
+- Review Incidents
+- Analyze Risk Exposure
+- Review Patch Priorities
+
+====================================================
+PHASE 5 — USER GUIDANCE
+====================================================
+
+Add subtle onboarding guidance.
+
+Examples:
+- "Recommended starting point"
+- "Advanced module"
+- "Most used"
+- "New"
+
+Add helper descriptions below major modules.
+
+====================================================
+PHASE 6 — COMMAND CENTER ROLE
+====================================================
+
+Command Center should become:
+- the global overview layer
+- NOT another feature-heavy module
+
+Simplify it into:
+- global metrics
+- active operations
+- risk overview
+- system health
+- top alerts
+- executive summary
+
+Do NOT overload it with advanced controls.
+
+====================================================
+PHASE 7 — PRODUCT POSITIONING
+====================================================
+
+Across the app, ensure the product communicates clearly:
+
+Red Ops = Offensive Security
+Blue Guard = Defensive Security
+Command Center = Global Intelligence
+
+Users must understand this within 10 seconds.
+
+====================================================
+FINAL GOAL
+====================================================
+
+Transform ShadowTwin from:
+"many advanced cyber features"
+
+into:
+
+"a structured, enterprise-grade cybersecurity platform with clear workflows and approachable UX."
+
+Focus on:
+- clarity
+- organization
+- hierarchy
+- usability
+- simplicity on the surface
+- advanced power underneath

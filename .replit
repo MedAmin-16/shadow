@@ -1,0 +1,56 @@
+modules = ["nodejs-20", "web", "bash"]
+[agent]
+expertMode = true
+integrations = ["javascript_database:1.0.0", "javascript_openrouter_ai_integrations:2.0.0"]
+stack = "FULLSTACK_JS"
+
+[nix]
+channel = "stable-25_05"
+packages = ["unzip", "nmap", "python3", "commix", "arjun", "sqlmap", "xorg.libX11", "xorg.libxcb", "xorg.libXcomposite", "xorg.libXcursor", "xorg.libXdamage", "xorg.libXext", "xorg.libXfixes", "xorg.libXi", "xorg.libXrender", "xorg.libXtst", "nss", "nspr", "atk", "dbus", "libdrm", "expat", "libxkbcommon", "pango", "cairo", "mesa", "alsa-lib", "xorg.libXrandr", "at-spi2-atk", "libgbm", "at-spi2-core", "gtk3", "gdk-pixbuf", "glib", "subfinder", "assetfinder", "nuclei", "dalfox"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Start application"
+
+[[workflows.workflow]]
+name = "Start application"
+author = "agent"
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "NODE_ENV=development npx tsx server/index.ts"
+waitForPort = 5000
+
+[[ports]]
+localPort = 3000
+externalPort = 3000
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[deployment]
+deploymentTarget = "autoscale"
+run = ["node", "./dist/index.cjs"]
+build = ["npm", "run", "build"]
+
+[userenv]
+
+[userenv.shared]
+PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH = "/nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium"
+SECURITY_TOOLS_BIN = "/home/runner/workspace/bin"
+ADMIN_PASSWORD = "bensaidmedamin16m@M"
+ADMIN_EMAIL = "medamin-1616@hotmail.com"
+ENCRYPTION_KEY = "816122ef328cc4b9cb7f70a599c0f3e28c24a7a63c7be75026e769e732167b3f"
+NODE_ENV = "development"

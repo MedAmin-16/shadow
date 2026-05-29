@@ -1,0 +1,160 @@
+You are now entering the STABILIZATION and POLISH phase of the ShadowTwin platform.
+
+IMPORTANT:
+DO NOT modify, remove, or replace any existing UI, dashboard design, theme, layout, or visual structure.
+DO NOT reset or recreate any pages.
+DO NOT change Red Ops / Blue Guard / Command Center UI or styling.
+
+Your goal is ONLY to improve stability, performance, and fix bugs WITHOUT changing the current design.
+
+Focus ONLY on:
+- stability
+- UX polish
+- performance
+- navigation reliability
+- visual refinement
+- realistic execution feel
+- responsiveness
+- consistency
+
+====================================================
+PHASE 1 — NAVIGATION & ROUTING STABILITY
+====================================================
+
+Audit and fix all navigation behavior across:
+- Portal Hub
+- Red Ops
+- Blue Guard
+- Command Center
+
+Requirements:
+- No UI changes
+- No redesigns
+- No layout modifications
+- No dashboard replacement
+- Only fix broken routing and navigation logic
+- No dead routes
+- No blank renders
+- All sidebar links functional
+- Proper active state highlighting
+- Graceful fallback routes
+- Loading states during navigation
+
+====================================================
+PHASE 2 — SOCKET.IO & LIVE STREAM STABILITY
+====================================================
+
+Audit all real-time systems:
+- Neural Execution Log
+- SOC Event Feed
+- AI Decision Streams
+- Telemetry Panels
+- Cyber Range battle streams
+
+Requirements:
+- DO NOT change UI components
+- Fix only logic issues
+- No duplicate events
+- No memory leaks
+- No repeated subscriptions
+- Proper cleanup on unmount
+- Stable reconnection handling
+- Prevent event flooding
+- Prevent UI freezes
+
+====================================================
+PHASE 3 — EXECUTION REALISM
+====================================================
+
+Improve realism WITHOUT changing UI structure.
+
+Requirements:
+- Only adjust timing and data flow
+- Better pacing of events
+- Cleaner data formatting
+- Consistent severity logic
+- No visual redesign
+- No component replacement
+
+====================================================
+PHASE 4 — PERFORMANCE OPTIMIZATION
+====================================================
+
+Optimize performance WITHOUT changing UI.
+
+Requirements:
+- Prevent unnecessary re-renders
+- Lazy load modules where possible
+- Optimize React Flow rendering
+- Reduce animation overhead
+- Debounce expensive updates
+- Improve responsiveness
+- Optimize charts refresh rates
+
+====================================================
+PHASE 5 — UI POLISH (NO VISUAL REBUILD)
+====================================================
+
+ONLY minor cosmetic improvements allowed.
+
+Allowed:
+- spacing fixes
+- typography consistency
+- hover smoothness
+- loading skeleton improvements
+- empty state improvements
+
+NOT allowed:
+- redesign
+- layout change
+- theme change
+- structure change
+
+====================================================
+PHASE 6 — FINDINGS & REPORT QUALITY
+====================================================
+
+Improve data formatting ONLY.
+
+Requirements:
+- Better readability of existing components
+- Cleaner severity labels
+- Structured text improvements
+- NO UI redesign
+- NO component replacement
+
+====================================================
+PHASE 7 — BEGINNER FRIENDLINESS
+====================================================
+
+Improve guidance WITHOUT changing UI.
+
+Requirements:
+- tooltips only
+- labels only
+- helper text only
+- no layout changes
+- no navigation changes
+
+====================================================
+PHASE 8 — FINAL ENTERPRISE PASS
+====================================================
+
+Audit system stability ONLY.
+
+Check:
+- broken imports
+- console errors
+- duplicate logic
+- routing inconsistencies
+- performance issues
+- responsiveness issues
+
+DO NOT change any UI during fixes.
+
+====================================================
+FINAL GOAL
+====================================================
+
+Make ShadowTwin stable, fast, and production-ready
+WITHOUT changing its existing UI, design, or structure.

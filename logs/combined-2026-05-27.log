@@ -1,0 +1,21 @@
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 02:02:27.886"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 02:02:27.888"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 11:30:01.944"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 11:30:01.946"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 12:07:36.390"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 12:07:36.391"}
+{"failCount":1,"level":"info","message":"[SecurityReport] OWASP audit completed","overall":"FAIL","passCount":10,"score":83,"service":"shadowtwin","timestamp":"2026-05-27 12:08:16.512","warnCount":1}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 13:57:59.126"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 13:57:59.127"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 14:00:03.304"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 14:00:03.305"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 14:07:26.468"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 14:07:26.469"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 15:15:27.770"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 15:15:27.771"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 15:31:40.196"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 15:31:40.197"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 16:03:43.604"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 16:03:43.605"}
+{"level":"info","message":"[Backup] Cron scheduler armed — daily backup at 03:00 UTC","service":"shadowtwin","timestamp":"2026-05-27 16:04:44.692"}
+{"level":"info","message":"ShadowTwin platform online","mode":"development","port":5000,"service":"shadowtwin","timestamp":"2026-05-27 16:04:44.692"}

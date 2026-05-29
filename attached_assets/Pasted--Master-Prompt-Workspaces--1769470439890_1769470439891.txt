@@ -1,0 +1,32 @@
+باهي يا أمين، هذا الـ Master Prompt الكامل اللي يجمع كل شيء: التقسيمة متاع الزوز عوالم (Workspaces) والربط "الذكي" بيناتهم باش الـ AI يترجم الهجوم لإصلاح في نفس اللحظة.
+
+انسخ هذا الكل وابعثوا لـ Replit AI:
+
+🚀 [Master Implementation: Dual-Workspace Synchronization]
+"I want to restructure the entire application into Two Separate Workspaces (Red-Ops vs. Blue-Guard) that act as two different 'points of view' for the same engine. They must be perfectly synchronized in real-time.
+
+1. Workspace Restructuring:
+
+RED-OPS Workspace: A dedicated 'Hacker Mode' environment. The sidebar must ONLY show: Main Operations, Stealth Discovery, ShadowLogic, Loot Vault, and Live War-Room. Theme: Dark/Neon Red.
+
+BLUE-GUARD Workspace: A dedicated 'Manager/Defender Mode' environment. The sidebar must ONLY show: Strategy Center, Risk Analysis, Patch Tracker, Compliance, and Executive Reports. Theme: Clean/Professional Blue.
+
+The Portal: Create a top-level navigation (or a landing portal) that allows me to enter either workspace. Each must feel like a completely different, standalone professional app.
+
+2. The Synchronization Logic (The "Brain"):
+
+Shared Backend: Both workspaces must pull from the same database. A scan started in Red-Ops must reflect immediately in Blue-Guard.
+
+Real-Time AI Interpretation: When a Red Agent finds a vulnerability:
+
+In Red-Ops: Show the raw payload, technical logs, and exploit evidence.
+
+In Blue-Guard: Trigger Agent 10 to automatically translate that finding into a 'Defense Ticket'. It should populate the Patch Tracker and the Financial Risk Calculator instantly.
+
+Cross-Workspace State: If I'm running a scan in Red and switch to Blue, I should see the security score dropping in real-time as vulnerabilities are discovered.
+
+3. AI Advisor Integration:
+
+Ensure the Blue-Guard AI Advisor has full access to all findings from the Red-Ops side. It should be able to explain complex technical exploits in simple business terms and provide step-by-step remediation plans.
+
+Please implement this dual-workspace architecture now. Make it feel like a high-end Enterprise Security Platform for my presentation at the 'Riyeda' event."

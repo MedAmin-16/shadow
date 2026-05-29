@@ -1,0 +1,26 @@
+Let's consolidate our heavy offensive capabilities within the Red Operations workspace. We need to refactor the "Attack Operations" panel to seamlessly integrate 4 core systems together: Stealth Discovery, ShadowLogic (Reasoning Engine), Source Code Audit, and the Cyber Range, while wiring a robust target-aware demo engine for live evaluations.
+
+Please execute this comprehensive implementation across our repository:
+
+1. WORKSPACE LAYOUT INTEGRATION (Red Ops Unified View):
+Inside the Red Ops workspace view, create a clean, responsive tabbed or split-grid dashboard layout under "Attack Operations" to house these 4 specific domains using our premium matrix-green and black cyber aesthetic:
+
+- TAB 1: Stealth Discovery (Shadow IT & Asset OSINT):
+  Wire this to our asset discovery interface. It must show passive mapping, shadow endpoint discovery, and hidden infrastructure enumeration. (See Demo Engine logic below).
+- TAB 2: ShadowLogic AI Engine (Live Chain-of-Thought):
+  Integrate the dynamic live-streaming view of Grok-Beta/OpenRouter thought chains, displaying the live execution logic mapping, active hypotheses, and final tactical verdicts.
+- TAB 3: Source Code Audit (Static & LLM Automated Analysis):
+  Integrate the `sourceAuditController.ts` interface here. Allow users to paste a Git repository link or code snippet to trigger the static analysis parser, outputting structural flaw listings driven by Groq.
+- TAB 4: Cyber Range (Offensive Simulation Env):
+  Elevate the staging panel. Connect it to our simulated attack scripts, letting analysts run automated, pre-packaged training scenarios against standard vulnerable targets safely.
+
+2. TARGET-AWARE DEMO ENGINE FOR STEALTH DISCOVERY (TAB 1):
+Currently, running a scan in Stealth Discovery returns an empty state. We need to integrate our global Demo Seeding Engine (from P0.5) directly into this view to handle evaluation flows seamlessly:
+- When a scan is initiated, intercept the query. If `process.env.ALLOW_DEMO_SEEDING === "true"` or our DevOps Demo Toggle is ACTIVE, do not return an empty state.
+- Parse the user-inputted target domain (e.g., `target.com` or `company.tn`) and dynamically generate a structured, professional simulation payload matching that specific target.
+- The seeded data must dynamically render: Hidden Staging assets (e.g., `dev.api.target.com`, `vpn-test.target.com`), Port Scan matrices (SSH, Nginx, MySQL), and exposure metadata (e.g., "Expired SSL Certificate", "Unauthenticated Backup Directory").
+- Simulate a live streaming effect where these discovered assets cascade into the view sequentially over 2-3 seconds with active loading animations, mimicking real-time OSINT scraping.
+
+3. BACKEND & ROUTING CONSOLIDATION:
+- Ensure `server/routes.ts` groups the controllers for these 4 modules under a unified, authenticated API prefix: `/api/redops/attack-ops/`.
+- Maintain full session security, role-based controls (RBAC), and multi-tenant isolation, ensuring that database mutations or execution states generated within these modules remain linked to the active organization profile.

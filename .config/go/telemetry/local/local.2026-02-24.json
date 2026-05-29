@@ -1,0 +1,67 @@
+{
+ "Week": "2026-02-24",
+ "LastWeek": "",
+ "X": 0.8427168152995359,
+ "Programs": [
+  {
+   "Program": "cmd/compile",
+   "Version": "go1.25.5",
+   "GoVersion": "go1.25.5",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "compile/invocations": 4
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/go",
+   "Version": "go1.25.5",
+   "GoVersion": "go1.25.5",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "go/buildcache/miss": 4,
+    "go/buildcache/stdlib-recompiled": 4,
+    "go/env/flag:json": 7,
+    "go/goroot:other": 27,
+    "go/invocations": 27,
+    "go/list/flag:compiled": 4,
+    "go/list/flag:deps": 4,
+    "go/list/flag:e": 12,
+    "go/list/flag:export": 4,
+    "go/list/flag:f": 12,
+    "go/list/flag:find": 4,
+    "go/list/flag:json": 4,
+    "go/list/flag:pgo": 4,
+    "go/list/flag:test": 4,
+    "go/mode:gopath": 19,
+    "go/mode:module": 8,
+    "go/platform/host/linux/major-version:6": 27,
+    "go/platform/host/linux/version:6-14": 27,
+    "go/platform/target/goamd64:v1": 27,
+    "go/platform/target/goarch:amd64": 27,
+    "go/platform/target/goos:linux": 27,
+    "go/subcommand:env": 7,
+    "go/subcommand:list": 16,
+    "go/subcommand:version": 4
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "golang.org/x/tools/gopls",
+   "Version": "devel",
+   "GoVersion": "go1.25.5",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "gopls/client:other": 4,
+    "gopls/gotoolchain:auto": 4,
+    "gopls/goversion:1.25": 4,
+    "gopls/telemetryprompt/attempts:0": 4
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}

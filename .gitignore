@@ -1,0 +1,16 @@
+# Local / Replit
+.local/
+.local/**
+
+# pnpm
+.pnpm-store/
+
+# sqlmap outputs
+sqlmap/
+**/sqlmap/output/
+
+# binaries / state
+*.bin
+.env
+bin/
+nuclei-templates/

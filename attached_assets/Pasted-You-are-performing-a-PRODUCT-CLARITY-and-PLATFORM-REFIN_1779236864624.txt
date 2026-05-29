@@ -1,0 +1,136 @@
+You are performing a PRODUCT CLARITY and PLATFORM REFINEMENT pass on the Blue Guard workspace inside ShadowTwin.
+
+IMPORTANT:
+DO NOT redesign the UI.
+DO NOT replace dashboards.
+DO NOT modify themes, colors, layouts, animations, or visual identity.
+DO NOT rebuild any pages.
+DO NOT change the current dashboard structure.
+
+The existing visual system must remain EXACTLY as it is.
+
+====================================================
+GOAL
+====================================================
+
+Simplify Blue Guard into a more focused, realistic, professional defensive security platform.
+
+The current issue is NOT missing functionality.
+
+The issue is:
+- feature overload
+- futuristic clutter
+- unnecessary complexity
+- unclear product positioning
+
+Your task is to CLEAN and ORGANIZE the platform WITHOUT changing the visual design.
+
+====================================================
+KEEP THESE CORE MODULES
+====================================================
+
+These are strategic core systems and must remain fully intact:
+
+- Strategy Center
+- SOC Center
+- Threat Shield
+- Risk Analysis
+- Patch Command
+- Compliance Center
+- Cyber Range
+- Audit Trail
+
+Keep all existing routes, layouts, themes, cards, animations, and dashboards.
+
+====================================================
+MOVE / SIMPLIFY FUTURISTIC FEATURES
+====================================================
+
+The following systems feel too experimental or too cinematic for the current production platform.
+
+DO NOT delete them completely.
+
+Instead:
+- move them under Future Ops
+- mark them as Experimental / Preview
+- reduce their visibility in the main workflow
+- stop presenting them as core production systems
+
+Move or isolate:
+- Agent-V (Deepfake Sentinel)
+- Psychological Profiling
+- GIANT-SLAYER Protocol
+- advanced deception systems
+- extreme autonomous counter-operation systems
+
+====================================================
+SIMPLIFY OVER-EXAGGERATED CLAIMS
+====================================================
+
+Reduce unrealistic marketing language.
+
+Examples:
+- Remove exaggerated throughput claims like "1.4 TB/s"
+- Reduce unrealistic infrastructure mutation frequency
+- Make descriptions feel believable and enterprise-grade
+- Keep the platform impressive but grounded
+
+====================================================
+PATCH COMMAND REFINEMENT
+====================================================
+
+Keep:
+- AI Sentinel
+- Virtual Patching
+- GitHub remediation workflows
+- Maintenance scheduling
+- patch prioritization
+
+But simplify wording and workflows so they feel:
+- cleaner
+- easier to understand
+- less military/cinematic
+
+====================================================
+BLUE GUARD POSITIONING
+====================================================
+
+Blue Guard should clearly feel like:
+
+"An AI-powered defensive cybersecurity operations platform"
+
+NOT:
+- a military sci-fi simulation
+- a secret cyber warfare lab
+- an unrealistic autonomous AI weapon system
+
+====================================================
+SIDEBAR & NAVIGATION
+====================================================
+
+Do NOT redesign sidebars.
+
+Only:
+- improve organization
+- reduce clutter
+- keep advanced/experimental items inside Future Ops or collapsed sections
+
+====================================================
+FINAL GOAL
+====================================================
+
+Transform Blue Guard into:
+- cleaner
+- more realistic
+- easier to understand
+- enterprise believable
+- investor friendly
+- client friendly
+
+WITHOUT changing:
+- dashboards
+- themes
+- layouts
+- animations
+- visual identity
+- current UI structure

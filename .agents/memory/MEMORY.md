@@ -1,0 +1,2 @@
+- [Admin isAdmin seed fix](admin-seed-fix.md) — admin user may be seeded with isAdmin:false; startup now patches it idempotently.
+- [DevOps engine locations](devops-engine.md) — logger/healthCheck/watchdog/backup in server/src/devops/; routes at /api/devops/* (admin-only via req.isAdmin from session).

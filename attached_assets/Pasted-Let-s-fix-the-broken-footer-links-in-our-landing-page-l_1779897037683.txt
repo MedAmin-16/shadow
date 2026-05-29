@@ -1,0 +1,27 @@
+Let's fix the broken footer links in our landing page layout. Currently, clicking on any footer link does nothing. We need to implement all corresponding frontend pages/views and wire up the routing properly using realistic, context-aware content that reflects our actual platform state (without lying about certifications like SOC2, but framing them as part of our security compliance vision).
+
+Please implement the following routes and simple, clean, dark-themed markdown/HTML content views:
+
+1. PRODUCT TRACK:
+- `/features`: Summary of our AI Swarm Orchestration, Real-time Terminal, and 22-vector Business Logic matrices.
+- `/pricing`: Clean pricing layout showing the Free Tier (with current limits) and the Pro/Ultimate tiers integrated with our new Stripe/Crypto billing track.
+- `/security`: Documenting our internal hardening (Helmet CSP, non-root Docker contexts, SSRF IP Guards, AES-256 finding encryption).
+- `/enterprise`: Clear framing stating our roadmap toward dedicated Swiss Data Residency configurations, SSO/SAML support, and future compliance audits.
+
+2. COMPANY TRACK:
+- `/about`: The vision of building the next generation of autonomous offensive security AI.
+- `/blog`: A clean template placeholder showing 1-2 realistic cyber security / AI post stubs.
+- `/careers`: Stating we are currently in stealth-mode/pre-seed and looking for ambitious cyber/AI engineers down the road.
+- `/contact`: A functional message form that wires to a server endpoint or placeholder array.
+
+3. RESOURCES TRACK:
+- `/documentation`: A clean, structured quick-start guide on how to add targets, verify domain ownership, and initiate a multi-agent workflow.
+- `/api-reference`: Simple API docs mapping our authenticated endpoints like triggering scans via CLI or checking session status.
+- `/status`: Connect this directly to our existing operational DevOps health endpoints (`/api/devops/health`) to display live visual metrics pills.
+- `/changelog`: Chronicle our recent structural iterations (e.g., "v1.1.0 - Core session/API keys PostgreSQL migration, artificial delays removal, hybrid Stripe/Crypto gateways").
+
+4. LEGAL TRACK:
+- `/privacy` & `/terms`: Realistic SaaS templates highlighting data ownership, localized scanning authorization boundaries, and responsible usage agreements.
+- `/cookie-policy` & `/licenses`: Transparent listing of our open-source dependencies (Nuclei, Dalfox, SQLMap, etc.) and cookie session context.
+
+Update the central Router files and link all active anchor tags (`<a>` or `<Link>`) inside the footer component to point to these newly established paths so that clicking them routes smoothly.

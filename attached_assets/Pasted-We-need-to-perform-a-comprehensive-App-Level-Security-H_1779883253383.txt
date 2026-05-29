@@ -1,0 +1,24 @@
+We need to perform a comprehensive App-Level Security Hardening on the entire ShadowTwin codebase to protect it against reverse engineering, token theft, injection attacks, and container escapes. 
+
+Please implement the following security layers:
+
+1. Express Anti-Brute Force & Rate Limiting:
+- Set up `express-rate-limit` globally on all `/api/` endpoints, and a very strict limit on `/api/auth/*` and `/api/devops/*` routes.
+- Integrate `helmet` middleware to configure secure HTTP headers (HSTS, X-Content-Type-Options, X-Frame-Options, and a robust Content Security Policy suitable for our dynamic streaming logs).
+
+2. Input Sanitation & Query Defense:
+- Audit all backend endpoints executing dynamic commands or shell processes (`spawn()`, `exec()`). Enforce strict regex validation or whitelisting on user inputs (like target domains or URLs) to completely eliminate Command Injection vulnerabilities.
+- Ensure all custom database interactions utilize parameterized queries or safe ORM inputs to prevent SQL Injection.
+
+3. Secure Cookie Management & JWT Hardening:
+- Update JWT generation to use `RS256` or secure `HS256` configurations with automatic secret key rotation simulation.
+- Configure all session cookies with `HttpOnly`, `Secure` (for production), and `SameSite=Strict` flags to defeat XSS token theft and CSRF.
+
+4. Docker Container Hardening:
+- Double-check the `Dockerfile` to guarantee the application *never* falls back to root privileges. Ensure the custom `shadowtwin` user owns the execution paths.
+- Drop unnecessary Linux capabilities inside the runtime layer to secure the container environment.
+
+5. API Key Encryption At Rest:
+- In the database schema, ensure any sensitive external tokens harvested or configuration keys stored (like `SHODAN_API_KEY` or user credentials) are encrypted at rest using `AES-256-GCM` before being committed to the database, rather than keeping them in plain text.
+
+Provide a full security report in the log showing that our platform is fundamentally resilient against the OWASP Top 10 vectors.

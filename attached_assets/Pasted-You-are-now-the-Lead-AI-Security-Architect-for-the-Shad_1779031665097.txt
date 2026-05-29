@@ -1,0 +1,284 @@
+You are now the Lead AI Security Architect for the ShadowTwin platform.
+
+Your task is to transform the existing “Red Ops” workspace into a next-generation autonomous offensive security platform with enterprise-grade attack intelligence, adaptive agents, operational memory, and AI-vs-AI simulation capabilities.
+
+IMPORTANT:
+- Preserve the current UI aesthetic and existing functionality.
+- Do NOT break current routes, Socket.IO streams, or workspace synchronization.
+- Extend the architecture professionally.
+- Maintain cinematic cyberpunk design language.
+- All new systems must integrate into the existing WorkspaceSync context and Red Ops layout.
+
+====================================================
+PHASE 1 — ATTACK GRAPH INTELLIGENCE
+====================================================
+
+Build a new module:
+
+/red-ops/attack-graph
+
+Purpose:
+Visualize autonomous attack chains discovered by the agents.
+
+Features:
+- Interactive attack graph UI
+- Node types:
+  - Targets
+  - Credentials
+  - Vulnerabilities
+  - Services
+  - Privilege Escalations
+  - Lateral Movement
+  - Cloud Assets
+- Animated connections between nodes
+- Risk scoring for each chain
+- AI-generated “Most Dangerous Path”
+- Expand/collapse graph clusters
+- Timeline replay of attack progression
+- Live updates from active scans
+
+Graph examples:
+Public Web App
+→ SQLi
+→ Database Access
+→ JWT Secret
+→ Admin Account
+→ Cloud Credentials
+→ Production Access
+
+Requirements:
+- Use React Flow or equivalent graph engine
+- Real-time sync with findings database
+- Persist chains in backend storage
+- Add export capability for attack graphs
+
+====================================================
+PHASE 2 — AGENT MEMORY SYSTEM
+====================================================
+
+Implement persistent operational memory for all agents.
+
+Features:
+- Historical target memory
+- Previous scan fingerprints
+- Stored bypass techniques
+- Known technologies per target
+- Reusable exploit chains
+- Learned authentication patterns
+- Historical WAF behavior
+- Previous credentials discovered
+
+Requirements:
+- Build vector-based memory storage
+- Semantic retrieval for agents
+- Context injection into Groq prompts
+- Long-term memory retention
+- Memory tagging by target and operation
+
+Create:
+- MemoryService
+- AgentMemoryManager
+- Retrieval pipeline
+- Memory cleanup system
+
+====================================================
+PHASE 3 — ADAPTIVE AUTONOMOUS RETRY ENGINE
+====================================================
+
+Upgrade exploit execution logic.
+
+If exploitation fails:
+- Analyze failure reason
+- Generate alternate payload
+- Retry using different strategy
+- Rotate headers/user-agents
+- Adjust timing
+- Try encoding/obfuscation
+- Attempt WAF bypass
+
+Requirements:
+- Confidence scoring
+- Retry limits
+- Strategy mutation system
+- AI reasoning before retries
+- Full logging into Neural Execution Log
+
+Add new log type:
+◉ STRATEGY SHIFT
+
+====================================================
+PHASE 4 — THREAT INTELLIGENCE ENGINE
+====================================================
+
+Create a threat intelligence enrichment pipeline.
+
+Integrations:
+- CVE feeds
+- KEV catalog
+- EPSS scores
+- ASN intelligence
+- Shodan-style enrichment
+- Technology fingerprinting
+- Breach exposure intelligence
+
+Features:
+- Exploit likelihood scoring
+- Real-world risk assessment
+- “Actively Exploited” badges
+- Threat actor relevance
+- Exposure intelligence
+
+====================================================
+PHASE 5 — OPSEC & STEALTH LAYER
+====================================================
+
+Implement operational stealth controls.
+
+Features:
+- Randomized timing
+- Request jitter
+- Header rotation
+- User-agent rotation
+- Scan pacing profiles
+- Low-noise mode
+- Proxy chain support
+- Anti-detection strategy system
+
+Modes:
+- Aggressive
+- Balanced
+- Stealth
+- Ultra Low Noise
+
+====================================================
+PHASE 6 — AI ADVERSARY PERSONALITIES
+====================================================
+
+Create autonomous adversary profiles.
+
+Profiles:
+- APT Mode
+- Ransomware Mode
+- Insider Threat Mode
+- Stealth Recon Mode
+- Fast Strike Mode
+
+Each profile changes:
+- Agent behavior
+- Tool selection
+- Aggression level
+- Scan depth
+- Exploitation logic
+- OPSEC settings
+
+====================================================
+PHASE 7 — AI vs AI CYBER RANGE
+====================================================
+
+Create autonomous offensive-vs-defensive simulation.
+
+Red AI:
+- Attempts exploitation
+- Adapts payloads
+- Tries evasions
+
+Blue AI:
+- Detects attacks
+- Generates alerts
+- Creates defensive actions
+- Attempts containment
+
+Features:
+- Live battle timeline
+- Detection heatmap
+- Evasion scoring
+- Autonomous response generation
+- Replay system
+
+====================================================
+PHASE 8 — COMMAND CENTER
+====================================================
+
+Build a cinematic global operations dashboard.
+
+Route:
+/red-ops/command-center
+
+Features:
+- Global live operations map
+- Threat heatmap
+- Live agent statuses
+- Active attack chains
+- Autonomous operation metrics
+- Risk exposure counters
+- Realtime system telemetry
+- Animated cyber visuals
+- Security posture overview
+
+Design:
+- Futuristic military-grade cyber command aesthetic
+- Dark UI with neon accents
+- Smooth animations
+- Live streaming activity
+
+====================================================
+PHASE 9 — ENTERPRISE REMEDIATION
+====================================================
+
+Add enterprise remediation workflows.
+
+Features:
+- AI-generated remediation plans
+- Patch recommendations
+- Jira integration
+- Slack alerts
+- CI/CD integration
+- DevSecOps workflows
+- Ticket tracking
+- Verification rescans
+
+====================================================
+PHASE 10 — ADVANCED APPLICATION INTELLIGENCE
+====================================================
+
+Upgrade web application understanding.
+
+Features:
+- Authentication flow mapping
+- Role discovery
+- Hidden endpoint discovery
+- SPA route analysis
+- GraphQL schema inference
+- API relationship mapping
+- Multi-step workflow understanding
+- Business logic attack reasoning
+
+====================================================
+IMPORTANT IMPLEMENTATION RULES
+====================================================
+
+- Keep all existing features operational.
+- Preserve Socket.IO live streaming.
+- Preserve existing workspace routes.
+- Preserve current styling direction.
+- Use modular architecture.
+- Add clean backend service separation.
+- Use TypeScript throughout.
+- Keep enterprise scalability in mind.
+- Ensure findings synchronize globally.
+- Maintain cinematic UI quality.
+- Avoid fake simulations whenever possible.
+- Use real operational logic and realistic data flows.
+- Add proper loading states and animations.
+- Ensure all new systems are responsive.
+
+At the end:
+- Generate all required frontend components
+- Generate backend architecture
+- Generate services
+- Generate routes
+- Generate schemas
+- Generate state management
+- Generate integration logic
+- Generate example data flows
+- Generate upgrade documentation

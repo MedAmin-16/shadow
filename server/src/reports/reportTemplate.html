@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security Audit Report — {{TARGET_URL}}</title>
+  <style>
+    /* ── Reset & base ─────────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.55;
+      color: #1a1f2e;
+      background: #ffffff;
+    }
+
+    /* ── Page layout ──────────────────────────────────────────────────────── */
+    @page {
+      size: A4;
+      margin: 16mm 18mm 16mm 18mm;
+    }
+
+    @page :first { margin-top: 0; }
+
+    .page-break { page-break-before: always; }
+
+    /* ── Cover page ───────────────────────────────────────────────────────── */
+    .cover {
+      background: linear-gradient(150deg, #0d1117 0%, #161b27 55%, #1c2336 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover::before {
+      content: "";
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,0.18) 0%, transparent 70%);
+    }
+
+    .cover::after {
+      content: "";
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(239,68,68,0.12) 0%, transparent 70%);
+    }
+
+    .cover-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 40px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      border-radius: 9px;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .brand-icon svg { width: 22px; height: 22px; fill: #ffffff; }
+
+    .brand-name {
+      font-size: 18pt;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+
+    .brand-name span {
+      color: #818cf8;
+    }
+
+    .cover-badge {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #94a3b8;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      border: 1px solid #334155;
+      border-radius: 4px;
+      padding: 4px 10px;
+    }
+
+    .cover-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cover-eyebrow {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #6366f1;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .cover-title {
+      font-size: 30pt;
+      font-weight: 800;
+      color: #f1f5f9;
+      line-height: 1.15;
+      margin-bottom: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    .cover-title em {
+      font-style: normal;
+      color: #818cf8;
+    }
+
+    .cover-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .cover-meta-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .cover-meta-label {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #64748b;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .cover-meta-value {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #e2e8f0;
+      word-break: break-all;
+    }
+
+    .cover-risk-bar {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+
+    .risk-bar-label {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #64748b;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .risk-bar-counts {
+      display: flex;
+      gap: 10px;
+    }
+
+    .risk-pill {
+      flex: 1;
+      border-radius: 6px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .risk-pill .pill-count {
+      font-size: 16pt;
+      font-weight: 800;
+      line-height: 1;
+      display: block;
+    }
+
+    .risk-pill .pill-label {
+      font-size: 7pt;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 3px;
+    }
+
+    .pill-critical { background: rgba(239,68,68,0.18); border: 1px solid rgba(239,68,68,0.4); }
+    .pill-critical .pill-count { color: #f87171; }
+    .pill-critical .pill-label { color: #fca5a5; }
+
+    .pill-high { background: rgba(249,115,22,0.18); border: 1px solid rgba(249,115,22,0.4); }
+    .pill-high .pill-count { color: #fb923c; }
+    .pill-high .pill-label { color: #fdba74; }
+
+    .pill-medium { background: rgba(234,179,8,0.18); border: 1px solid rgba(234,179,8,0.4); }
+    .pill-medium .pill-count { color: #facc15; }
+    .pill-medium .pill-label { color: #fde047; }
+
+    .pill-low { background: rgba(59,130,246,0.18); border: 1px solid rgba(59,130,246,0.4); }
+    .pill-low .pill-count { color: #60a5fa; }
+    .pill-low .pill-label { color: #93c5fd; }
+
+    .pill-info { background: rgba(148,163,184,0.12); border: 1px solid rgba(148,163,184,0.25); }
+    .pill-info .pill-count { color: #94a3b8; }
+    .pill-info .pill-label { color: #cbd5e1; }
+
+    .cover-footer {
+      padding: 22px 40px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cover-footer-text {
+      font-size: 7.5pt;
+      color: #475569;
+    }
+
+    .cover-footer-text strong { color: #64748b; }
+
+    .confidential-stamp {
+      font-size: 7pt;
+      font-weight: 700;
+      color: #dc2626;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border: 1.5px solid #dc2626;
+      border-radius: 3px;
+      padding: 3px 8px;
+      opacity: 0.8;
+    }
+
+    /* ── Report body (pages 2+) ───────────────────────────────────────────── */
+    .report-body {
+      padding: 0;
+    }
+
+    /* ── Section headers ──────────────────────────────────────────────────── */
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .section-number {
+      width: 28px; height: 28px;
+      background: #6366f1;
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 14pt;
+      font-weight: 700;
+      color: #1a1f2e;
+      letter-spacing: -0.3px;
+    }
+
+    /* ── Executive summary ────────────────────────────────────────────────── */
+    .exec-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .exec-card {
+      border-radius: 8px;
+      border: 1px solid;
+      padding: 14px 16px;
+    }
+
+    .exec-card.total   { background: #f8fafc; border-color: #cbd5e1; }
+    .exec-card.crit    { background: #fef2f2; border-color: #fecaca; }
+    .exec-card.high    { background: #fff7ed; border-color: #fed7aa; }
+    .exec-card.risk    { background: #f0fdf4; border-color: #bbf7d0; }
+
+    .exec-card-count {
+      font-size: 22pt;
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .exec-card.total .exec-card-count { color: #334155; }
+    .exec-card.crit  .exec-card-count { color: #dc2626; }
+    .exec-card.high  .exec-card-count { color: #ea580c; }
+    .exec-card.risk  .exec-card-count { color: #16a34a; }
+
+    .exec-card-label {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .summary-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #6366f1;
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+
+    .summary-box p {
+      color: #374151;
+      line-height: 1.6;
+    }
+
+    .scan-info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .scan-info-row {
+      display: contents;
+    }
+
+    .scan-info-label {
+      background: #f8fafc;
+      padding: 10px 14px;
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+    }
+
+    .scan-info-value {
+      background: #ffffff;
+      padding: 10px 14px;
+      font-size: 9.5pt;
+      color: #1e293b;
+      border-bottom: 1px solid #e2e8f0;
+      font-weight: 500;
+      word-break: break-all;
+    }
+
+    /* ── Vulnerability table ──────────────────────────────────────────────── */
+    .vuln-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9pt;
+      margin-bottom: 24px;
+    }
+
+    .vuln-table thead tr {
+      background: #1a1f2e;
+      color: #e2e8f0;
+    }
+
+    .vuln-table th {
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .vuln-table th:first-child { border-radius: 6px 0 0 0; }
+    .vuln-table th:last-child  { border-radius: 0 6px 0 0; }
+
+    .vuln-table tbody tr {
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .vuln-table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .vuln-table tbody tr:hover {
+      background: #f1f5f9;
+    }
+
+    .vuln-table td {
+      padding: 10px 12px;
+      vertical-align: top;
+      color: #374151;
+    }
+
+    .vuln-table td.name-col {
+      font-weight: 600;
+      color: #1e293b;
+      max-width: 180px;
+    }
+
+    .vuln-table td.desc-col {
+      max-width: 240px;
+      line-height: 1.45;
+      color: #475569;
+    }
+
+    /* ── Severity badges ──────────────────────────────────────────────────── */
+    .badge {
+      display: inline-block;
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .badge-critical { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+    .badge-high     { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
+    .badge-medium   { background: #fefce8; color: #a16207; border: 1px solid #fef08a; }
+    .badge-low      { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .badge-info     { background: #f8fafc; color: #475569; border: 1px solid #cbd5e1; }
+
+    /* ── Detailed findings ────────────────────────────────────────────────── */
+    .finding-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      page-break-inside: avoid;
+    }
+
+    .finding-header {
+      padding: 14px 18px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .finding-header.sev-critical { background: linear-gradient(135deg, #fef2f2, #fee2e2); border-bottom: 2px solid #fca5a5; }
+    .finding-header.sev-high     { background: linear-gradient(135deg, #fff7ed, #ffedd5); border-bottom: 2px solid #fdba74; }
+    .finding-header.sev-medium   { background: linear-gradient(135deg, #fefce8, #fef9c3); border-bottom: 2px solid #fde047; }
+    .finding-header.sev-low      { background: linear-gradient(135deg, #eff6ff, #dbeafe); border-bottom: 2px solid #93c5fd; }
+    .finding-header.sev-info     { background: linear-gradient(135deg, #f8fafc, #f1f5f9); border-bottom: 2px solid #cbd5e1; }
+
+    .finding-name {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #1a1f2e;
+      line-height: 1.3;
+    }
+
+    .finding-body {
+      padding: 16px 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .finding-field-label {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #64748b;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .finding-field-value {
+      font-size: 9.5pt;
+      color: #374151;
+      line-height: 1.55;
+    }
+
+    .evidence-block {
+      background: #0f172a;
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 8pt;
+      color: #94a3b8;
+      line-height: 1.5;
+      word-break: break-all;
+      white-space: pre-wrap;
+    }
+
+    .mitigation-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #22c55e;
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .mitigation-box p {
+      color: #166534;
+      font-size: 9.5pt;
+      line-height: 1.55;
+    }
+
+    /* ── No findings state ────────────────────────────────────────────────── */
+    .no-findings {
+      text-align: center;
+      padding: 48px 24px;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+    }
+
+    .no-findings-icon {
+      font-size: 32pt;
+      margin-bottom: 12px;
+    }
+
+    .no-findings h3 {
+      font-size: 13pt;
+      color: #166534;
+      margin-bottom: 6px;
+    }
+
+    .no-findings p {
+      color: #15803d;
+      font-size: 9pt;
+    }
+
+    /* ── Report page header / footer (printed pages) ─────────────────────── */
+    .report-page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0 14px;
+      border-bottom: 2px solid #e2e8f0;
+      margin-bottom: 28px;
+    }
+
+    .report-page-header-brand {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #6366f1;
+    }
+
+    .report-page-header-title {
+      font-size: 8.5pt;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .report-page-header-date {
+      font-size: 8pt;
+      color: #94a3b8;
+    }
+
+    .report-page-footer {
+      margin-top: 36px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .report-page-footer p {
+      font-size: 7.5pt;
+      color: #94a3b8;
+    }
+
+    /* ── Disclaimer ───────────────────────────────────────────────────────── */
+    .disclaimer-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #f59e0b;
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-top: 24px;
+    }
+
+    .disclaimer-box .disclaimer-title {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #92400e;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    .disclaimer-box p {
+      font-size: 8.5pt;
+      color: #78350f;
+      line-height: 1.55;
+    }
+
+    /* ── Utility ──────────────────────────────────────────────────────────── */
+    .text-muted { color: #94a3b8; font-style: italic; }
+    .mb-0 { margin-bottom: 0 !important; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════ COVER PAGE ═══════════════════ -->
+<div class="cover">
+  <div class="cover-header">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L4 6v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V6l-8-4zm-1 14l-3-3 1.41-1.41L11 13.17l4.59-4.58L17 10l-6 6z"/>
+        </svg>
+      </div>
+      <span class="brand-name">Shadow<span>Twin</span></span>
+    </div>
+    <span class="cover-badge">Autonomous Security Engine</span>
+  </div>
+
+  <div class="cover-body">
+    <div class="cover-eyebrow">Penetration Testing &amp; Vulnerability Assessment</div>
+    <div class="cover-title">Security<br/><em>Audit Report</em></div>
+
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Target</div>
+        <div class="cover-meta-value">{{TARGET_URL}}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Scan ID</div>
+        <div class="cover-meta-value">#{{SCAN_ID}}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Status</div>
+        <div class="cover-meta-value">{{SCAN_STATUS}}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Start Time</div>
+        <div class="cover-meta-value">{{STARTED_AT}}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Completed</div>
+        <div class="cover-meta-value">{{COMPLETED_AT}}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Duration</div>
+        <div class="cover-meta-value">{{DURATION}}</div>
+      </div>
+    </div>
+
+    <div class="cover-risk-bar">
+      <div class="risk-bar-label">Findings by Severity</div>
+      <div class="risk-bar-counts">
+        <div class="risk-pill pill-critical">
+          <span class="pill-count">{{COUNT_CRITICAL}}</span>
+          <span class="pill-label">Critical</span>
+        </div>
+        <div class="risk-pill pill-high">
+          <span class="pill-count">{{COUNT_HIGH}}</span>
+          <span class="pill-label">High</span>
+        </div>
+        <div class="risk-pill pill-medium">
+          <span class="pill-count">{{COUNT_MEDIUM}}</span>
+          <span class="pill-label">Medium</span>
+        </div>
+        <div class="risk-pill pill-low">
+          <span class="pill-count">{{COUNT_LOW}}</span>
+          <span class="pill-label">Low</span>
+        </div>
+        <div class="risk-pill pill-info">
+          <span class="pill-count">{{COUNT_INFO}}</span>
+          <span class="pill-label">Info</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-footer">
+    <div class="cover-footer-text">
+      Generated by <strong>ShadowTwin</strong> Autonomous Security Engine &nbsp;·&nbsp; {{REPORT_DATE}}
+    </div>
+    <div class="confidential-stamp">Confidential</div>
+  </div>
+</div>
+
+<!-- ═══════════════════ REPORT BODY ═══════════════════ -->
+<div class="report-body page-break">
+
+  <!-- Page header -->
+  <div class="report-page-header">
+    <span class="report-page-header-brand">ShadowTwin</span>
+    <span class="report-page-header-title">Security Audit Report — {{TARGET_URL}}</span>
+    <span class="report-page-header-date">{{REPORT_DATE}}</span>
+  </div>
+
+  <!-- ── 1. Executive Summary ──────────────────────────────────────────── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-number">1</div>
+      <div class="section-title">Executive Summary</div>
+    </div>
+
+    <div class="exec-grid">
+      <div class="exec-card total">
+        <div class="exec-card-count">{{TOTAL_FINDINGS}}</div>
+        <div class="exec-card-label">Total Findings</div>
+      </div>
+      <div class="exec-card crit">
+        <div class="exec-card-count">{{COUNT_CRITICAL_HIGH}}</div>
+        <div class="exec-card-label">Critical / High</div>
+      </div>
+      <div class="exec-card high">
+        <div class="exec-card-count">{{COUNT_MEDIUM}}</div>
+        <div class="exec-card-label">Medium Risk</div>
+      </div>
+      <div class="exec-card risk">
+        <div class="exec-card-count">{{RISK_SCORE}}</div>
+        <div class="exec-card-label">Risk Score</div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <p>{{EXECUTIVE_SUMMARY}}</p>
+    </div>
+
+    <div class="scan-info-grid">
+      <div class="scan-info-label">Target URL</div>
+      <div class="scan-info-value">{{TARGET_URL}}</div>
+      <div class="scan-info-label">Scan ID</div>
+      <div class="scan-info-value">#{{SCAN_ID}}</div>
+      <div class="scan-info-label">Scan Status</div>
+      <div class="scan-info-value">{{SCAN_STATUS}}</div>
+      <div class="scan-info-label">Started At</div>
+      <div class="scan-info-value">{{STARTED_AT}}</div>
+      <div class="scan-info-label">Completed At</div>
+      <div class="scan-info-value">{{COMPLETED_AT}}</div>
+      <div class="scan-info-label">Duration</div>
+      <div class="scan-info-value">{{DURATION}}</div>
+      <div class="scan-info-label">Methodology</div>
+      <div class="scan-info-value">Autonomous Sequential Intelligence Pipeline (Recon → Detection → Analysis → Exploit Validation)</div>
+      <div class="scan-info-label">Tools Used</div>
+      <div class="scan-info-value">subfinder · httpx · nuclei · ffuf · sqlmap · dalfox</div>
+    </div>
+  </div>
+
+  <!-- ── 2. Findings Overview Table ───────────────────────────────────── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-number">2</div>
+      <div class="section-title">Findings Overview</div>
+    </div>
+
+    {{FINDINGS_TABLE}}
+  </div>
+
+  <!-- ── 3. Detailed Findings ─────────────────────────────────────────── -->
+  <div class="section page-break">
+    <div class="report-page-header">
+      <span class="report-page-header-brand">ShadowTwin</span>
+      <span class="report-page-header-title">Security Audit Report — {{TARGET_URL}}</span>
+      <span class="report-page-header-date">{{REPORT_DATE}}</span>
+    </div>
+
+    <div class="section-header">
+      <div class="section-number">3</div>
+      <div class="section-title">Detailed Findings &amp; Remediation</div>
+    </div>
+
+    {{DETAILED_FINDINGS}}
+  </div>
+
+  <!-- ── 4. Disclaimer ────────────────────────────────────────────────── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-number">4</div>
+      <div class="section-title">Disclaimer &amp; Scope</div>
+    </div>
+
+    <div class="disclaimer-box">
+      <div class="disclaimer-title">Important Notice</div>
+      <p>
+        This report was generated automatically by the ShadowTwin Autonomous Security Engine.
+        All scanning activities were performed using passive and active techniques against the
+        declared target only. This report is strictly confidential and intended solely for the
+        authorised recipient. Redistribution or disclosure to unauthorised parties is prohibited.
+        The findings herein represent a point-in-time assessment and may not reflect the current
+        security posture of the target system. ShadowTwin accepts no liability for actions taken
+        or not taken based on the contents of this report. All remediation steps should be
+        validated by a qualified security professional before implementation.
+      </p>
+    </div>
+  </div>
+
+  <!-- Page footer -->
+  <div class="report-page-footer">
+    <p>ShadowTwin Autonomous Security Engine &nbsp;·&nbsp; Scan #{{SCAN_ID}}</p>
+    <p>Generated {{REPORT_DATE}} &nbsp;·&nbsp; CONFIDENTIAL</p>
+  </div>
+
+</div><!-- end report-body -->
+</body>
+</html>
